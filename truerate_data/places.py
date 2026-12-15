@@ -33,13 +33,44 @@ DISTRICT_RE = re.compile(
 )
 
 GROUP_RULES = [
+    ("Veteriner & Evcil Hayvan", ["veteriner", "veterinerlik", "evcil", "petshop", "pet shop", "barınak", "barınağı"]),
     ("Eczane", ["eczane"]),
-    ("Sağlık", ["hastane", "tıp merkezi", "klinik", "doktor", "poliklinik", "sağlık", "diş", "laboratuvar"]),
-    ("Market", ["market", "manav", "şarküteri", "bakkal", "kasap", "mağaza"]),
-    ("Kafe & Tatlı", ["kafe", "kahve", "pastane", "tatlı", "fırın", "çay", "dondurma", "fırını"]),
-    ("Restoran", ["restoran", "kebap", "döner", "köfte", "mangal", "pide", "lokanta", "meyhane",
-                  "balık", "hamburger", "pizza", "büfe", "ocakbaşı", "bar", "yemek", "mantı",
-                  "lahmacun", "çiğ köfte", "kokoreç", "dürüm", "steak", "sushi", "börek", "pub"]),
+    ("Sağlık", ["hastane", "hastanesi", "tıp", "klinik", "kliniği", "doktor", "doktoru", "poliklinik",
+                "sağlık", "diş", "dişçi", "laboratuvar", "uzmanı", "cerrah", "cerrahı", "dermatolog",
+                "psikolog", "psikoterapist", "ortodontist", "fizik", "hemşire", "aile hekimi", "acil servis",
+                "psikiyatr", "kardiyolog", "gastroenterolog", "görüntüleme", "rehabilitasyon", "nöroloji"]),
+    ("Güzellik & Bakım", ["kuaför", "kuaförü", "berber", "güzellik", "=spa", "manikür", "masaj", "epilasyon",
+                          "dövme", "solaryum"]),
+    ("Otomotiv & Ulaşım", ["benzin", "araba", "araç", "oto", "otopark", "park yeri", "taksi", "otobüs",
+                           "metro", "tren", "terminal", "ulaşım", "motosiklet", "lastik", "otomotiv",
+                           "motorlu", "akaryakıt", "iskele", "havaalanı", "havalimanı", "vapur"]),
+    ("Konaklama", ["otel", "pansiyon", "hostel", "apart otel", "konaklama", "tatil köyü", "butik otel"]),
+    ("Kafe & Tatlı", ["kafe", "kahve", "pastane", "tatlı", "tatlıcı", "fırın", "fırını", "çay", "çaycı",
+                      "dondurma", "dondurmacı", "kahvaltı", "baklava", "börekçi", "simit", "nargile"]),
+    ("Restoran", ["restoran", "restoranı", "kebap", "kebapçı", "dönerci", "döner", "köfteci", "mangal",
+                  "pideci", "lokanta", "lokantası", "meyhane", "balık", "hamburger", "pizza", "pizzacı",
+                  "büfe", "ocakbaşı", "=bar", "=barı", "=pub", "yemek", "mantı", "lahmacun", "çiğ köfte", "kokoreç",
+                  "dürüm", "steak", "sushi", "fast food", "tantuni", "çorbacı", "et lokantası", "bistro",
+                  "yiyecek", "tostçu", "yeme içme"]),
+    ("Market & Alışveriş", ["market", "süpermarket", "hipermarket", "manav", "şarküteri", "bakkal", "kasap",
+                            "mağaza", "mağazası", "alışveriş", "avm", "kitapçı", "ayakkabıcı", "kuyumcu",
+                            "optik", "butik", "pazar", "pazarı", "giyim", "mobilya", "elektronik", "oyuncak",
+                            "çiçekçi", "tekel", "içki", "outlet", "kırtasiye", "hırdavat", "nalbur", "dükkanı", "sahaf", "meyve sebze"]),
+    ("Eğitim", ["okul", "okulu", "anaokulu", "kreş", "eğitim", "üniversite", "üniversitesi", "kütüphane",
+                "kütüphanesi", "kurs", "dershane", "özel ders", "lise", "ilkokul", "ortaokul", "kolej",
+                "okul öncesi", "etüt", "yurt", "yurdu", "sınav", "akademik"]),
+    ("Kültür & Eğlence", ["müze", "müzesi", "park", "parkı", "sanat", "etkinlik", "spor", "sinema",
+                          "tiyatro", "konser", "plaj", "bahçe", "bahçesi", "spor salonu", "fitness",
+                          "havuz", "oyun", "eğlence", "cami", "camii", "kilise", "türbe", "tarihi",
+                          "turistik", "galeri", "hayvanat", "akvaryum", "mesire", "manzara", "kale", "kültür",
+                          "pilates", "yoga"]),
+    ("Kamu & Hizmet", ["devlet", "belediye", "belediyesi", "noter", "noterliği", "postane", "vergi",
+                       "resmi", "adalet", "adliye", "itfaiye", "askeri", "karakol", "emniyet", "polis",
+                       "banka", "bankası", "=atm", "sigorta", "avukat", "hukuk", "muhasebe", "muhasebeci",
+                       "mali", "emlak", "emlakçı", "gayrimenkul", "terzi", "tamir", "tamircisi", "servis",
+                       "servisi", "elektrikçi", "tesisatçı", "kargo", "kurye", "dernek", "vakıf", "ofis",
+                       "ofisi", "şirketi", "danışman", "danışmanı", "çevirmen", "nüfus", "muhtarlık",
+                       "temizlik", "kuru temizleme", "fotoğrafçı", "matbaa", "nakliyat"]),
 ]
 
 VISIT_KEYS = {
@@ -52,11 +83,21 @@ UNIT_DAYS = {"dakika": 0, "saat": 0, "gün": 1, "hafta": 7, "ay": 30.44, "yıl":
 
 
 def category_group(category):
-    first = str(category).split(",")[0].strip()
+    if not isinstance(category, str) or not category.strip():
+        return "Diğer"
+    first = category.split(",")[0].strip()
     low = first.replace("I", "ı").replace("İ", "i").lower()
+    tokens = low.split()
     for group, keys in GROUP_RULES:
-        if any(k in low for k in keys):
-            return group
+        for key in keys:
+            if key.startswith("="):
+                hit = key[1:] in tokens
+            elif " " in key:
+                hit = key in low
+            else:
+                hit = any(t.startswith(key) for t in tokens)
+            if hit:
+                return group
     return "Diğer"
 
 

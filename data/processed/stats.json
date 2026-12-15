@@ -20,12 +20,16 @@
   "places": {
     "items": 5611,
     "category_groups": {
-      "Restoran": 1352,
-      "Kafe & Tatlı": 1308,
-      "Market": 1282,
+      "Restoran": 1340,
+      "Kafe & Tatlı": 1336,
+      "Market & Alışveriş": 1295,
       "Eczane": 1227,
       "Sağlık": 384,
-      "Diğer": 58
+      "Diğer": 20,
+      "Kamu & Hizmet": 4,
+      "Kültür & Eğlence": 3,
+      "Veteriner & Evcil Hayvan": 1,
+      "Konaklama": 1
     },
     "with_district": 713
   },
