@@ -1,0 +1,15 @@
+{
+  "rows": 2447936,
+  "places": 240359,
+  "labels": {
+    "pozitif": 1693514,
+    "negatif": 556513,
+    "notr": 197909
+  },
+  "splits": {
+    "train": 1965492,
+    "val": 246442,
+    "test": 236002
+  },
+  "median_words": 11.0
+}
