@@ -1,0 +1,78 @@
+{
+  "cleaning": {
+    "places": {
+      "rows_in": 838583,
+      "drop_empty": 30572,
+      "drop_too_short": 427,
+      "drop_non_turkish": 68108,
+      "drop_duplicates": 8656,
+      "rows_out": 730820
+    },
+    "products": {
+      "rows_in": 582601,
+      "drop_empty": 316,
+      "drop_too_short": 10,
+      "drop_non_turkish": 71,
+      "drop_duplicates": 31800,
+      "rows_out": 550404
+    }
+  },
+  "places": {
+    "items": 5611,
+    "category_groups": {
+      "Restoran": 1352,
+      "Kafe & Tatlı": 1308,
+      "Market": 1282,
+      "Eczane": 1227,
+      "Sağlık": 384,
+      "Diğer": 58
+    },
+    "with_district": 713
+  },
+  "products": {
+    "items": 476,
+    "categories": {
+      "Aksesuar": 99,
+      "Kitap": 98,
+      "Giyim": 97,
+      "Elektronik": 93,
+      "Kozmetik & Kişisel Bakım": 89
+    }
+  },
+  "place_reviews": {
+    "rows": 730820,
+    "labels": {
+      "pozitif": 561108,
+      "negatif": 126262,
+      "notr": 43450
+    },
+    "splits": {
+      "train": 585543,
+      "val": 73497,
+      "test": 71780
+    },
+    "median_words": 14.0
+  },
+  "product_reviews": {
+    "rows": 550404,
+    "labels": {
+      "pozitif": 527293,
+      "notr": 13729,
+      "negatif": 9382
+    },
+    "splits": {
+      "train": 439511,
+      "val": 56130,
+      "test": 54763
+    },
+    "median_words": 7.0
+  },
+  "sentiment": {
+    "rows": 1281224,
+    "labels": {
+      "pozitif": 1088401,
+      "negatif": 135644,
+      "notr": 57179
+    }
+  }
+}

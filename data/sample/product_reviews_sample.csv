@@ -1,0 +1,501 @@
+review_id,product_id,text,text_clean,rating,label,image_count,review_date,n_words,aspects,split
+UR0137306,TY303809039,Hediyelik aldım güzel kaliteli,hediyelik aldım güzel kaliteli,4,pozitif,0,2023-03-05,4,kalite,train
+UR0409862,TY398010469,Çok beğendim alınabilir,çok beğendim alınabilir,5,pozitif,0,2024-08-20,3,,train
+UR0031457,TY160910480,Güzel memnun kaldık,güzel memnun kaldık,4,pozitif,1,2023-05-16,3,,train
+UR0345503,TY34117164,Minik hediye için çok teşekkürler çok güzel geldi ürünler,minik hediye için çok teşekkürler çok güzel geldi ürünler,5,pozitif,0,2024-11-12,9,,test
+UR0491387,TY672471753,2. kere alıyorum çok seviyorum,2 kere alıyorum çok seviyorum,5,pozitif,1,2025-07-08,5,,train
+UR0514853,TY119607851,Kardeşim için aldık gayet memnun kaldı. Kargosu çok hızlı geldi memnun kaldık,kardeşim için aldık gayet memnun kaldı kargosu çok hızlı geldi memnun kaldık,5,pozitif,2,2023-02-24,12,kargo,test
+UR0451517,TY302233375,"Ah nasıl güzel. Yeğenime aldım içinde çok güzel , öğretici şeyler var",ah nasıl güzel yeğenime aldım içinde çok güzel öğretici şeyler var,5,pozitif,0,2023-08-31,11,,train
+UR0290217,TY695869241,yumusacik kumaş 3 paket aldim,yumusacik kumaş 3 paket aldim,5,pozitif,0,2023-10-05,5,kargo|kalite,train
+UR0384155,TY123241249,sipariş verdiğim gün kargoya verildi hediye için de teşekkürler,sipariş verdiğim gün kargoya verildi hediye için de teşekkürler,5,pozitif,1,2022-12-24,9,kargo,train
+UR0205952,TY121342379,mayo ile aşk yaşayabilirim alın aldırın,mayo ile aşk yaşayabilirim alın aldırın,5,pozitif,0,2023-05-06,6,,train
+UR0196597,TY109948882,Ürünün kumaşı yumuşacık ben çok beğendim tavsiye ederim,ürünün kumaşı yumuşacık ben çok beğendim tavsiye ederim,5,pozitif,1,2023-08-23,8,kalite,train
+UR0127021,TY271052205,kullanışlı ve güzel,kullanışlı ve güzel,5,pozitif,0,2023-01-27,3,kullanim,train
+UR0244555,TY758917759,65 kg 160 boy M beden aldım bedeni iyi oldu alt göbeğim var o çıktı tabi alta külotlu çorap giyersem güzel olabilir kumaşı ince ben beğendim likralı esnek,65 kg 160 boy m beden aldım bedeni iyi oldu alt göbeğim var o çıktı tabi alta külotlu çorap giyersem güzel olabilir kumaşı ince ben beğendim likralı esnek,4,pozitif,0,2024-01-31,28,kalite|beden,val
+UR0118542,TY885411010,İndirimle aldık severek kullanıyoruz,indirimle aldık severek kullanıyoruz,5,pozitif,1,2025-09-13,4,fiyat,test
+UR0194971,TY51325251,Eşime hediye aldım çok severek giyiyor,eşime hediye aldım çok severek giyiyor,5,pozitif,1,2023-01-17,6,,train
+UR0468915,TY344517304,Tabi ki de çok güzel kalite iyi içerik,tabi ki de çok güzel kalite iyi içerik,5,pozitif,2,2023-04-10,8,kalite,train
+UR0429791,TY835058406,Kızımın daha verimli vakit geçirmesi için aldım el ve motor gelişimini destekleyen bir etkinlik kitabı ve firmanın bu kadar özenli hızlı kargo yapması ayrıca biDevamını Oku,kızımın daha verimli vakit geçirmesi için aldım el ve motor gelişimini destekleyen bir etkinlik kitabı ve firmanın bu kadar özenli hızlı kargo yapması ayrıca bidevamını oku,5,pozitif,0,2024-05-21,26,kargo,train
+UR0434560,TY119231625,6ncı yıldızı hakeden bir teslim süresi var dün verdim bugün elimde baya kaliteli de bi ürün alacak varsa tereddütsüz verebilir siparişi 👍,6ncı yıldızı hakeden bir teslim süresi var dün verdim bugün elimde baya kaliteli de bi ürün alacak varsa tereddütsüz verebilir siparişi,5,pozitif,0,2023-10-21,21,kargo|kalite,train
+UR0232406,TY829609674,Çok güzel çok rahat bir beden küçük alınabilir,çok güzel çok rahat bir beden küçük alınabilir,5,pozitif,0,2024-12-21,8,beden|kullanim,train
+UR0506686,TY68361137,Beğendim gayet iyi biraz kalın ama,beğendim gayet iyi biraz kalın ama,4,pozitif,3,2024-01-27,6,,train
+UR0445239,TY472866141,Güzel özet kitabı,güzel özet kitabı,4,pozitif,1,2023-04-17,3,,val
+UR0442154,TY472866141,Ürün çok güzel ve hızlı geldi hediye için teşekkürler,ürün çok güzel ve hızlı geldi hediye için teşekkürler,5,pozitif,1,2024-12-13,9,kargo,train
+UR0525105,TY346055177,Fiyatına göre çok güzel hızlıca şarj oluyor şarjı uzun süre diyor gücü de gayet iyi saç sakal kesiyor,fiyatına göre çok güzel hızlıca şarj oluyor şarjı uzun süre diyor gücü de gayet iyi saç sakal kesiyor,5,pozitif,0,2025-05-24,18,fiyat|kullanim,train
+UR0349714,TY776827526,Saç dökülmem durdu çok beğendim saçlarım ışıl ışıl oldu mükemmel,saç dökülmem durdu çok beğendim saçlarım ışıl ışıl oldu mükemmel,5,pozitif,0,2025-03-06,10,,train
+UR0496422,TY311629021,Paketleme güzel telefonuma taktım gerçekten muhteşem çok beğendim severek kullanıyorum her zamanda buradan sipariş veriyorum,paketleme güzel telefonuma taktım gerçekten muhteşem çok beğendim severek kullanıyorum her zamanda buradan sipariş veriyorum,5,pozitif,0,2023-10-06,15,kargo,train
+UR0494715,TY723791701,Cok tereddüt ederek almıştım ama gercekten tam bir fiyat performans ürünü gönül rahatlığıyla alabilirsiniz. ayrıca satıcı ilgisiz cevap vermiyor diyenlere inanmDevamını Oku,cok tereddüt ederek almıştım ama gercekten tam bir fiyat performans ürünü gönül rahatlığıyla alabilirsiniz ayrıca satıcı ilgisiz cevap vermiyor diyenlere inanmdevamını oku,5,pozitif,0,2024-01-24,22,fiyat|satici|kullanim,train
+UR0496488,TY311629021,"Hızlı teslimat, uygun fiyat ve kaliteli duruyor. Teşekkürler, çevremdekilere de tavsiye ettim",hızlı teslimat uygun fiyat ve kaliteli duruyor teşekkürler çevremdekilere de tavsiye ettim,5,pozitif,0,2023-06-19,12,kargo|kalite|fiyat,train
+UR0489240,TY286274907,fiyatına göre mükemmel ürün okul için almıştım yeterli oluyor biraz küçük ama bilgisayar da sığıyor,fiyatına göre mükemmel ürün okul için almıştım yeterli oluyor biraz küçük ama bilgisayar da sığıyor,5,pozitif,0,2023-12-19,15,fiyat,train
+UR0434321,TY119231625,Satıcının notu ve kartların güzelliği çok hoşş 💓 Kartlarım eksiksiz geldi,satıcının notu ve kartların güzelliği çok hoşş kartlarım eksiksiz geldi,5,pozitif,2,2024-08-15,10,satici,train
+UR0380396,TY813530927,ürünü beğendim hızlı ve güvenilir teslimat yapıldı teşekkürler,ürünü beğendim hızlı ve güvenilir teslimat yapıldı teşekkürler,5,pozitif,0,2025-11-08,8,kargo,val
+UR0065142,TY292456313,Kardeşime hediye almıştım çok çok beğendi,kardeşime hediye almıştım çok çok beğendi,5,pozitif,0,2023-11-15,6,,train
+UR0065168,TY292456313,Her yüz tipine yakışabilecek bir gözlük muhteşem 😍,her yüz tipine yakışabilecek bir gözlük muhteşem,5,pozitif,0,2023-02-03,7,,train
+UR0316625,TY146938263,Harika bi ürün bunu hep kullanıyorum,harika bi ürün bunu hep kullanıyorum,4,pozitif,0,2023-03-30,6,,test
+UR0083023,TY326680211,"Fiyatına göre çok kaliteli, renkleri çok güzel gönül rahatlığıyla satın alabilirsiniz",fiyatına göre çok kaliteli renkleri çok güzel gönül rahatlığıyla satın alabilirsiniz,5,pozitif,1,2024-04-05,11,kalite|fiyat|gorunum|kullanim,train
+UR0222023,TY354307473,"Ürün çok hoş biraz iç gösteriyor doğru iç çamaşırıyla kullanılırsa sorun olmaz ,mükemmel tarz bir parça",ürün çok hoş biraz iç gösteriyor doğru iç çamaşırıyla kullanılırsa sorun olmaz mükemmel tarz bir parça,5,pozitif,0,2023-01-21,16,,train
+UR0296664,TY464044192,ben 28 beden aldım biraz geniş oldu kumaşıda çok güzel rahatlıkla alabilirsiniz,ben 28 beden aldım biraz geniş oldu kumaşıda çok güzel rahatlıkla alabilirsiniz,5,pozitif,0,2024-07-24,12,kalite|beden|kullanim,test
+UR0304548,TY415751393,"Bayıldım tam kalıp,kalite kendi bedeninizi alabilirsiniz 😍😍😍",bayıldım tam kalıp kalite kendi bedeninizi alabilirsiniz,5,pozitif,2,2023-05-05,7,kalite|beden,train
+UR0372980,TY805657975,Aşırı iyi bir ürün arkadaşımın önerisiyle kullanmaya başladım çok hafif ve fazla makyaj yapmayanlar için ideal indirimdeyken denk gelip almam daha da güzel olduDevamını Oku,aşırı iyi bir ürün arkadaşımın önerisiyle kullanmaya başladım çok hafif ve fazla makyaj yapmayanlar için ideal indirimdeyken denk gelip almam daha da güzel oldudevamını oku,5,pozitif,1,2025-06-14,25,fiyat,train
+UR0105866,TY89369937,Hiç tereddüt etmeden alın aldırın asla pişman olmazsınız,hiç tereddüt etmeden alın aldırın asla pişman olmazsınız,5,pozitif,2,2025-01-16,8,,train
+UR0108719,TY184785181,Kolyeye bayıldım. Aynı fotoğraftaki gibi. Yanındaki hediye içinde teşekkürler.,kolyeye bayıldım aynı fotoğraftaki gibi yanındaki hediye içinde teşekkürler,5,pozitif,3,2023-01-25,9,gorunum,train
+UR0012669,TY640296193,Tesekkur ederim,tesekkur ederim,5,pozitif,0,2024-02-03,2,,train
+UR0096263,TY346671044,çanta gerçekten çok güzel ve kaliteli sadece biraz küçük,çanta gerçekten çok güzel ve kaliteli sadece biraz küçük,5,pozitif,0,2025-01-14,9,kalite,train
+UR0537894,TY98394315,Ba yıl dıkkk,ba yıl dıkkk,5,pozitif,0,2023-05-25,3,,test
+UR0439933,TY737144683,gerçekten çok iyi soruları seviyeli soruları var katkısı çok iyi,gerçekten çok iyi soruları seviyeli soruları var katkısı çok iyi,5,pozitif,0,2024-01-17,10,,train
+UR0036673,TY361278224,Çok çok güzel hediye aldım bayıldım,çok çok güzel hediye aldım bayıldım,5,pozitif,0,2022-12-17,6,,train
+UR0256230,TY129998832,Çok güzel ama bir beden küçük alınabilir,çok güzel ama bir beden küçük alınabilir,4,pozitif,1,2023-02-04,7,beden,train
+UR0214923,TY647936461,şık ve rahat teşekkürler,şık ve rahat teşekkürler,5,pozitif,0,2024-08-03,4,gorunum|kullanim,train
+UR0294317,TY112791546,İndirimde aldım çok güzeller,indirimde aldım çok güzeller,5,pozitif,0,2023-03-26,4,fiyat,train
+UR0105029,TY89369937,yumuşacık kaliteli teşekkür ederim,yumuşacık kaliteli teşekkür ederim,5,pozitif,0,2023-07-29,4,kalite,train
+UR0035245,TY47778377,harika beğendim 55 kiloyum m beden aldım tam oldu,harika beğendim 55 kiloyum m beden aldım tam oldu,5,pozitif,0,2025-05-22,9,beden,train
+UR0172618,TY289359712,Ürün çok geç geldi sanırım yoğunluktan. Ten rengi ve beyaz tam oldu ama siyah olanın orta demir kısmı batıyor,ürün çok geç geldi sanırım yoğunluktan ten rengi ve beyaz tam oldu ama siyah olanın orta demir kısmı batıyor,3,notr,0,2023-09-28,19,kargo|beden,test
+UR0198495,TY308670701,ben hediye aldim gorumcem cok beğendi rahat yumusak pijama takimi,ben hediye aldim gorumcem cok beğendi rahat yumusak pijama takimi,5,pozitif,0,2023-01-18,10,kullanim,train
+UR0019651,TY105802103,Fotoğraftaki bilekliklerin birebiri geldi çok güzeller bayıldım umarım çabuk kararmazlar. Kargom iki gunde geldi,fotoğraftaki bilekliklerin birebiri geldi çok güzeller bayıldım umarım çabuk kararmazlar kargom iki gunde geldi,5,pozitif,0,2022-12-20,14,kargo|gorunum,train
+UR0126891,TY221688114,hepsi çok güzel,hepsi çok güzel,5,pozitif,0,2023-12-22,3,,train
+UR0292147,TY127039374,çok güzel kesinlikle alın tam kalıp,çok güzel kesinlikle alın tam kalıp,5,pozitif,0,2025-11-05,6,beden,train
+UR0439143,TY309333666,eğitici çok güzel,eğitici çok güzel,5,pozitif,0,2025-01-27,3,,train
+UR0202041,TY308670701,gayet güzel ürün teşekkürler alınır bu fiyata,gayet güzel ürün teşekkürler alınır bu fiyata,5,pozitif,0,2023-10-01,7,fiyat,train
+UR0411167,TY445943018,Kızım çok beğendi güzel vakit geçiriyor,kızım çok beğendi güzel vakit geçiriyor,5,pozitif,0,2024-11-06,6,,train
+UR0309990,TY1069292,hızlı kargo güzel paketlenmiş,hızlı kargo güzel paketlenmiş,5,pozitif,0,2025-06-23,4,kargo,train
+UR0471722,TY680219055,derecesiz olmasına rağmen çok güzel düzleştiriyor 2 kere de düz yapıyor fiyatına göre çok iyi,derecesiz olmasına rağmen çok güzel düzleştiriyor 2 kere de düz yapıyor fiyatına göre çok iyi,5,pozitif,0,2025-02-28,15,fiyat,train
+UR0416936,TY797022237,Çok beğendim bebeğimde beğenerek oynadı :),çok beğendim bebeğimde beğenerek oynadı,5,pozitif,0,2024-12-09,5,,train
+UR0521559,TY346055177,O kadar iyi geldi kiii bayıldım teşekkürler satıcı 👍,o kadar iyi geldi kiii bayıldım teşekkürler satıcı,5,pozitif,1,2024-10-18,8,satici,train
+UR0086764,TY97387075,"Çok zarif ve narin duruyor, kaba değil. Bir de ayarlanabilir",çok zarif ve narin duruyor kaba değil bir de ayarlanabilir,5,pozitif,1,2024-04-17,10,,train
+UR0279187,TY89234145,Hediye aldım arkadaşım beğendi,hediye aldım arkadaşım beğendi,5,pozitif,0,2024-10-22,4,,train
+UR0372408,TY5973659,Sağlam bir şekilde teslim aldım güzel ürün ayrıca hediye içinde teşekkür ederim,sağlam bir şekilde teslim aldım güzel ürün ayrıca hediye içinde teşekkür ederim,5,pozitif,3,2024-05-27,12,kargo|kalite,train
+UR0063149,TY346883630,ben çok beğendim tahmin ettiğimden daha büyük geldi,ben çok beğendim tahmin ettiğimden daha büyük geldi,5,pozitif,2,2023-11-06,8,beden,train
+UR0103266,TY739444196,Çok ciciler,çok ciciler,5,pozitif,0,2023-08-31,2,,train
+UR0189436,TY192288850,Tam bedeninizi alabilirsiniz. Kullanışlı,tam bedeninizi alabilirsiniz kullanışlı,4,pozitif,0,2024-03-22,4,beden|kullanim,train
+UR0328122,TY4283174,ürün kusurlu geldi,ürün kusurlu geldi,1,negatif,3,2024-06-12,3,,train
+UR0005389,TY119174827,Gayet güzel uygun fiyatlı,gayet güzel uygun fiyatlı,4,pozitif,1,2023-07-13,4,fiyat,train
+UR0140161,TY322778133,yeğenim için sipariş etmiştim güzel beğendim kendime de aynısını sipariş ettim,yeğenim için sipariş etmiştim güzel beğendim kendime de aynısını sipariş ettim,5,pozitif,0,2024-08-24,11,,train
+UR0397376,TY138203087,çok güzel harika duruyor sürmesi de çok kolay.tavsiye ederim,çok güzel harika duruyor sürmesi de çok kolay tavsiye ederim,4,pozitif,1,2023-10-25,10,,train
+UR0094737,TY741900188,yeğenlerime aldım çok beğendik...,yeğenlerime aldım çok beğendik,4,pozitif,0,2024-12-22,4,,train
+UR0330214,TY782969121,bu krem bir efsane şiddetle almanızı tavsiye ederm,bu krem bir efsane şiddetle almanızı tavsiye ederm,5,pozitif,0,2024-06-13,8,,train
+UR0490902,TY672471753,güzel geldi ben ve arkadaşıma aldım sağlam ve temiz geldi öneririm,güzel geldi ben ve arkadaşıma aldım sağlam ve temiz geldi öneririm,5,pozitif,0,2025-05-12,11,kalite,train
+UR0145965,TY760985542,Urunun bu kadar kucuk gelecegini bilmiyordum,urunun bu kadar kucuk gelecegini bilmiyordum,4,pozitif,1,2024-10-10,6,,test
+UR0378260,TY813530927,Cok cabuk elime ulasti oncelikle bunun icin tşk ederim kokusuna bayildim ilk denemem olucak umuyorum iyi olucak,cok cabuk elime ulasti oncelikle bunun icin tşk ederim kokusuna bayildim ilk denemem olucak umuyorum iyi olucak,5,pozitif,0,2024-09-10,17,kullanim,train
+UR0243081,TY746556084,Bence mükemmel bi jean tam beden,bence mükemmel bi jean tam beden,5,pozitif,2,2023-11-23,6,beden,train
+UR0436743,TY119231625,Beğendim umarım uğurlu gelir😍,beğendim umarım uğurlu gelir,5,pozitif,0,2024-08-07,4,,test
+UR0072930,TY457048633,Kalitesi güzel kargo da hızlıydı sadece biraz büyük bekliyordum küçük geldi başka türlü gayet iyi,kalitesi güzel kargo da hızlıydı sadece biraz büyük bekliyordum küçük geldi başka türlü gayet iyi,5,pozitif,0,2024-03-22,15,kargo|kalite|beden,train
+UR0344755,TY167311621,iki adet aldım.,iki adet aldım,5,pozitif,0,2024-10-23,3,,test
+UR0251606,TY770026924,@demetin-renkleri tavsiyesi ilie aldım çok güzel teşekkürler,demetin renkleri tavsiyesi ilie aldım çok güzel teşekkürler,5,pozitif,0,2025-11-09,8,gorunum,train
+UR0379584,TY69364859,Mükkemmeel,mükkemmeel,5,pozitif,0,2024-11-06,1,,train
+UR0140352,TY322778133,guzel ya saglam tutuyolar begendim,guzel ya saglam tutuyolar begendim,5,pozitif,0,2024-11-18,5,,train
+UR0441779,TY737144683,kampa başladıysanız konu anlatımla birlikte soru bankasınıda almalısınız başka kaynaktan soru çözünce fazla kafa karıştırıcı oluyor,kampa başladıysanız konu anlatımla birlikte soru bankasınıda almalısınız başka kaynaktan soru çözünce fazla kafa karıştırıcı oluyor,5,pozitif,2,2023-10-08,16,,val
+UR0147412,TY826407400,Çanta tam fiyat performans ürünü. Çok beğendim üniversite için almıştım gayet yeterli geldi. Gönül rahatlığıyla alabilirsiniz.,çanta tam fiyat performans ürünü çok beğendim üniversite için almıştım gayet yeterli geldi gönül rahatlığıyla alabilirsiniz,5,pozitif,0,2024-11-30,16,fiyat|kullanim,val
+UR0176710,TY758919517,"çok beğendim, boyu uzundu. 168 cm ye 63 kilo L rahat oldu. anneme de aldım ölçtüm tam beden oldu. süper",çok beğendim boyu uzundu 168 cm ye 63 kilo l rahat oldu anneme de aldım ölçtüm tam beden oldu süper,5,pozitif,0,2025-05-16,20,beden|kullanim,train
+UR0219061,TY647936461,Beğendik👍🏻👍🏻👍🏻,beğendik,5,pozitif,0,2024-01-20,1,,train
+UR0054265,TY787747307,Fiyatına göre gayet güzel ve kaliteli.,fiyatına göre gayet güzel ve kaliteli,5,pozitif,0,2024-05-18,6,kalite|fiyat,train
+UR0251170,TY70205319,çok çok iyi bir ceket fiyat olarak da çok uygun sadece bana küçük geldi kalıbı dar di bı beden büyük sipariş ettim inşallah olur,çok çok iyi bir ceket fiyat olarak da çok uygun sadece bana küçük geldi kalıbı dar di bı beden büyük sipariş ettim inşallah olur,5,pozitif,0,2024-10-20,24,fiyat|beden,train
+UR0043467,TY320044976,biraz küçük ama güzel ürün teşekkür ederim,biraz küçük ama güzel ürün teşekkür ederim,4,pozitif,0,2023-03-29,7,,train
+UR0279241,TY444174053,cok guzel her seyle gıyıyorum bayıldım yumusacık bu markadan kesınlıkle tekrar alısverıs yapacagım,cok guzel her seyle gıyıyorum bayıldım yumusacık bu markadan kesınlıkle tekrar alısverıs yapacagım,5,pozitif,0,2025-06-06,13,,train
+UR0510251,TY672690858,çok zarif çok tatlı fiyatı da çok uygun,çok zarif çok tatlı fiyatı da çok uygun,5,pozitif,1,2023-11-15,8,fiyat,train
+UR0067690,TY292456313,Ürün çok güzel alın aldırın gerçekten. kutusu falan sapasağlam geldi.,ürün çok güzel alın aldırın gerçekten kutusu falan sapasağlam geldi,5,pozitif,1,2023-10-19,10,,train
+UR0549783,TY666158167,Bence çok güzel seside yüksek sağlam geldi güvenle alabilirsiniz ben çok beğendim,bence çok güzel seside yüksek sağlam geldi güvenle alabilirsiniz ben çok beğendim,5,pozitif,3,2024-08-26,12,kalite|kullanim,train
+UR0395747,TY138203087,harika bir ürün şimdiye kadar kullandıklarım arasında en iyisi diyebilirim,harika bir ürün şimdiye kadar kullandıklarım arasında en iyisi diyebilirim,5,pozitif,0,2024-01-21,10,,train
+UR0421477,TY64741412,Fenomen kadar kaliteli bir yayıncılık görmedim.Paketlemesi güzeldi. Kitaplar hasar almamış. Hızlı geldi.,fenomen kadar kaliteli bir yayıncılık görmedim paketlemesi güzeldi kitaplar hasar almamış hızlı geldi,5,pozitif,3,2023-01-27,13,kargo|kalite,train
+UR0226001,TY73626453,Çok beğenerek kullanıyorum. Sıcacık tutuyo 🌸,çok beğenerek kullanıyorum sıcacık tutuyo,5,pozitif,0,2023-02-06,5,,train
+UR0219098,TY647936461,cok iyiler,cok iyiler,5,pozitif,0,2025-04-07,2,,val
+UR0055442,TY327326374,rengi çok güzel ve çok şık,rengi çok güzel ve çok şık,5,pozitif,0,2024-03-07,6,gorunum,train
+UR0082912,TY326680211,bayıldım çok kaliteli hızlı teslimat teşekkür ederim,bayıldım çok kaliteli hızlı teslimat teşekkür ederim,5,pozitif,2,2024-03-09,7,kargo|kalite,test
+UR0138192,TY666811870,kardeşime aldım severek kullanıyor.,kardeşime aldım severek kullanıyor,5,pozitif,0,2024-10-08,4,,train
+UR0340405,TY788015692,hediye için tesekkur ederim .çok güzel çok etkili indirime düşmüşken 3 tane daha sipariş ettim .inşallah onlardan da hediye çıkar. satıcıya teşekkürler,hediye için tesekkur ederim çok güzel çok etkili indirime düşmüşken 3 tane daha sipariş ettim inşallah onlardan da hediye çıkar satıcıya teşekkürler,5,pozitif,0,2025-04-16,22,fiyat|satici,train
+UR0119955,TY885411010,"Kız arkadaşıma hediye aldım, çok beğendi harika bir ürün.",kız arkadaşıma hediye aldım çok beğendi harika bir ürün,5,pozitif,0,2023-12-15,9,,test
+UR0205990,TY121342379,çok güzel tam istediğim gibi oldu,çok güzel tam istediğim gibi oldu,4,pozitif,0,2023-05-29,6,,val
+UR0035840,TY348763598,kizim icin aldim gorundugu gibi geldi ama bir turlu tutmadi saci,kizim icin aldim gorundugu gibi geldi ama bir turlu tutmadi saci,5,pozitif,0,2025-12-02,11,,train
+UR0247173,TY758917759,kumaşı çok güzel diz yapmıyor kırışıklık olmuyor bana hediye alındı bende arkadaşıma aldım çok memnun kaldım teşekkürler,kumaşı çok güzel diz yapmıyor kırışıklık olmuyor bana hediye alındı bende arkadaşıma aldım çok memnun kaldım teşekkürler,5,pozitif,0,2025-03-17,17,kalite,train
+UR0366142,TY32430400,çok güzel ve uygun fiyata aldım,çok güzel ve uygun fiyata aldım,5,pozitif,0,2024-12-28,6,fiyat,train
+UR0312978,TY146981093,Teşekkür ederim deneyeceğim ayrıca küçük hediyeler için de çok teşekkür ederim ☺️,teşekkür ederim deneyeceğim ayrıca küçük hediyeler için de çok teşekkür ederim,5,pozitif,0,2023-12-18,11,,train
+UR0044246,TY320044976,Çok güzeller ve kaliteli,çok güzeller ve kaliteli,5,pozitif,1,2023-08-07,4,kalite,train
+UR0509639,TY672690858,Telefonda çok şeker duruyor ben bunun kulaklık kılıfını da aldım takım olsun diye mis gibi bir ürün,telefonda çok şeker duruyor ben bunun kulaklık kılıfını da aldım takım olsun diye mis gibi bir ürün,5,pozitif,0,2023-09-17,17,,train
+UR0005499,TY119174827,Hep istediğim modeldi bu fiyata inanılır gibi değil çok beğendim 😊,hep istediğim modeldi bu fiyata inanılır gibi değil çok beğendim,5,pozitif,2,2023-05-01,10,fiyat,val
+UR0266799,TY322910602,"Gayet güzel, oversize olduğu için 1 beden küçük almak gerekiyor.",gayet güzel oversize olduğu için 1 beden küçük almak gerekiyor,5,pozitif,0,2024-04-27,10,beden,train
+UR0302135,TY148847612,çok guzel kesinlikle guvenilir,çok guzel kesinlikle guvenilir,5,pozitif,0,2024-08-29,4,,train
+UR0299865,TY126662165,Çok güzel çok memnun kaldım tavsiye ediyorum.,çok güzel çok memnun kaldım tavsiye ediyorum,5,pozitif,0,2023-11-26,7,,train
+UR0099252,TY778536514,Her kombinime eşlik ediyorlar ben bayıldım 🥰,her kombinime eşlik ediyorlar ben bayıldım,5,pozitif,0,2024-08-29,6,,train
+UR0534039,TY61563374,Çok güzel beğenerek kullanıyorum,çok güzel beğenerek kullanıyorum,5,pozitif,0,2023-01-22,4,,train
+UR0478463,TY776896321,çok güzel bir şekilde geldi ama ses kalitesi biraz düşük yinede çok beğendim,çok güzel bir şekilde geldi ama ses kalitesi biraz düşük yinede çok beğendim,4,pozitif,0,2024-07-29,13,kalite|kullanim,val
+UR0423399,TY305199325,Kızım için aldım çok memnun kaldık öğrenirken eglendigini görmek beni ayrıca çok memnun etti teşekkürler,kızım için aldım çok memnun kaldık öğrenirken eglendigini görmek beni ayrıca çok memnun etti teşekkürler,5,pozitif,0,2023-09-17,15,,train
+UR0455895,TY88678242,çok beğendim bu fiyata harika arkadaşlarım içinde aldım hediye içinde teşekkürler,çok beğendim bu fiyata harika arkadaşlarım içinde aldım hediye içinde teşekkürler,5,pozitif,1,2024-09-10,11,fiyat,train
+UR0056416,TY100474337,Çok güzel duruyor kibar,çok güzel duruyor kibar,5,pozitif,0,2023-03-20,4,,train
+UR0427302,TY305199325,odamizdaki ve masamizdaki yerini hemen aldı çok sevdiler yararlı olacağını düşünüyorum,odamizdaki ve masamizdaki yerini hemen aldı çok sevdiler yararlı olacağını düşünüyorum,5,pozitif,1,2023-07-12,11,,val
+UR0018184,TY333530807,Günlük hayatımda severek kullanıyorum öneririm😊,günlük hayatımda severek kullanıyorum öneririm,4,pozitif,1,2023-06-14,5,,test
+UR0259136,TY750123244,bayıldım tam kalıp ama biraz bil olsun istersen bir beden buyuk al,bayıldım tam kalıp ama biraz bil olsun istersen bir beden buyuk al,5,pozitif,0,2023-11-23,12,beden,test
+UR0488856,TY672471753,Kalite çok güzel kargo desen oda hızlı paketleme harika güvenle rahat rahat alabilirsiniz hediyeler için teşekkürler 🙏🏼,kalite çok güzel kargo desen oda hızlı paketleme harika güvenle rahat rahat alabilirsiniz hediyeler için teşekkürler,5,pozitif,3,2024-08-13,16,kargo|kalite|kullanim,train
+UR0478688,TY717630074,başarılı satıcı,başarılı satıcı,5,pozitif,0,2025-03-02,2,satici,train
+UR0510686,TY2543106,cokk hafif tam geldi eksiksizz ve özenli pakett tsklerr,cokk hafif tam geldi eksiksizz ve özenli pakett tsklerr,4,pozitif,3,2025-09-20,9,kargo,train
+UR0279850,TY743154464,Beklediğimden güzel geldi.Tam kalıp,beklediğimden güzel geldi tam kalıp,5,pozitif,0,2024-09-25,5,beden,train
+UR0264237,TY750015435,kızlar bi beden büyük alın çok güzel bi atlet 166 56 kiloya normalde s giyiyodum m beden aldım tam oldu 💖💖,kızlar bi beden büyük alın çok güzel bi atlet 166 56 kiloya normalde s giyiyodum m beden aldım tam oldu,5,pozitif,0,2025-10-10,20,beden,train
+UR0232307,TY829609674,çook çok rahat ürün sürekli olarak bunları kullanıyorum ve lastikli olan bütün iç çamaşırlarımı attım diyebilirim,çook çok rahat ürün sürekli olarak bunları kullanıyorum ve lastikli olan bütün iç çamaşırlarımı attım diyebilirim,5,pozitif,0,2024-07-26,16,kullanim,train
+UR0110843,TY444770884,Kalitesi gayet iyi not da çok hoştu &lt;3,kalitesi gayet iyi not da çok hoştu lt 3,4,pozitif,3,2023-01-17,9,kalite,train
+UR0241480,TY164607327,Beğendim kalıp normal,beğendim kalıp normal,5,pozitif,0,2025-12-02,3,beden,test
+UR0494323,TY723791701,Ürün elime ulaştı gayet güzel duruyor. Umarım çok memnun kalırım. Tavsiye üzerine aldım.,ürün elime ulaştı gayet güzel duruyor umarım çok memnun kalırım tavsiye üzerine aldım,5,pozitif,0,2025-12-11,13,kargo,test
+UR0127540,TY221688114,teşekkür ederim kargom geldi ürün güzel tavsiye ederim,teşekkür ederim kargom geldi ürün güzel tavsiye ederim,5,pozitif,2,2023-03-21,8,kargo,train
+UR0343420,TY34117164,favori parfümüm benim indirimdeyken stok yaptim,favori parfümüm benim indirimdeyken stok yaptim,5,pozitif,0,2023-04-08,6,fiyat,train
+UR0219228,TY354307473,Çok rahat bir takım,çok rahat bir takım,4,pozitif,0,2023-08-09,4,kullanim,train
+UR0048509,TY31870357,Mükemmel kalite tavsiye ediyorum,mükemmel kalite tavsiye ediyorum,5,pozitif,0,2023-04-14,4,kalite,train
+UR0211196,TY197926375,kardeşime aldım fp ürünü beğenerek kullanıyor.,kardeşime aldım fp ürünü beğenerek kullanıyor,4,pozitif,0,2023-05-05,6,,train
+UR0345764,TY167311621,Tavsiye ederim Saçları yumuşacık yapıyor,tavsiye ederim saçları yumuşacık yapıyor,4,pozitif,1,2023-11-03,5,,train
+UR0186335,TY368918634,"Fiyatına göre oldukça çok çok iyi 👍🏽 Çok beğendim 😊 Kumaşı olsun, lastik kısmı, renkleri gerçekten güzel👌🏽",fiyatına göre oldukça çok çok iyi çok beğendim kumaşı olsun lastik kısmı renkleri gerçekten güzel,5,pozitif,2,2023-03-06,15,kalite|fiyat|gorunum,train
+UR0506118,TY313144913,çok güzel beğendim,çok güzel beğendim,5,pozitif,0,2024-02-08,3,,train
+UR0547072,TY645239243,Allah hepimize yardamcı olsun 😭,allah hepimize yardamcı olsun,5,pozitif,0,2023-02-07,4,,train
+UR0440085,TY737144683,ben çok beğendim,ben çok beğendim,5,pozitif,1,2023-09-22,3,,train
+UR0144499,TY760985542,KÜMENİN ARKASINI YOLLASAYDINIZ BARİ ABLAM BE,kümenin arkasını yollasaydınız bari ablam be,5,pozitif,1,2023-12-21,6,,val
+UR0222358,TY364296360,Ürün kalitesi çok güzel bir beden büyük alın,ürün kalitesi çok güzel bir beden büyük alın,5,pozitif,0,2023-09-21,8,kalite|beden,train
+UR0029460,TY160910480,hediye aldık çok beğenildi,hediye aldık çok beğenildi,5,pozitif,0,2024-01-18,4,,train
+UR0196088,TY51325251,guzel sicak tutuyor.,guzel sicak tutuyor,5,pozitif,0,2023-02-15,3,,train
+UR0481066,TY199537756,Kılıfların yanında aldım fiyatı çok iyi bence koruma da güzel,kılıfların yanında aldım fiyatı çok iyi bence koruma da güzel,5,pozitif,1,2023-04-29,10,fiyat,train
+UR0009335,TY130588799,ürün kaliteli değil kolay kırılabilir,ürün kaliteli değil kolay kırılabilir,3,notr,0,2025-09-02,5,kalite,train
+UR0142336,TY322778133,çok güzel kullanisli,çok güzel kullanisli,5,pozitif,1,2023-02-28,3,,train
+UR0100868,TY472814306,Ürün gayet güzel,ürün gayet güzel,4,pozitif,1,2023-04-13,3,,train
+UR0529365,TY96121599,Mükemmell,mükemmell,5,pozitif,0,2024-12-09,1,,train
+UR0201159,TY363712968,giy çık her dolapta bulundurulması gereken çok şık bir kazak dokusuu mukoo,giy çık her dolapta bulundurulması gereken çok şık bir kazak dokusuu mukoo,5,pozitif,0,2023-01-25,12,gorunum,train
+UR0030531,TY160334999,ürünun kumaşı güzel ve kargo hızlıydı sevdim,ürünun kumaşı güzel ve kargo hızlıydı sevdim,5,pozitif,0,2023-01-31,7,kargo|kalite,train
+UR0105041,TY89369937,Alt açma örtüsü Ile beraber aldım çok güzel ve kullanışlı,alt açma örtüsü ıle beraber aldım çok güzel ve kullanışlı,5,pozitif,2,2023-12-09,10,kullanim,train
+UR0189904,TY368918634,Aşırı guzel. yumuşacık,aşırı guzel yumuşacık,5,pozitif,0,2023-07-04,3,,train
+UR0190741,TY192288850,Kendi bedeninizi alın. 169 boy 65 kilo m beden,kendi bedeninizi alın 169 boy 65 kilo m beden,5,pozitif,0,2025-08-11,9,beden,train
+UR0134746,TY666811870,Çok güzel geldi ellime çok beğendim sizlerde tafsiye ederim 💖,çok güzel geldi ellime çok beğendim sizlerde tafsiye ederim,5,pozitif,0,2025-04-30,9,,train
+UR0177961,TY758919517,Söylenildiği kadar var çok rahat çok güzel kesim kendi bedeninizi alın,söylenildiği kadar var çok rahat çok güzel kesim kendi bedeninizi alın,5,pozitif,0,2024-03-10,11,beden|kullanim,val
+UR0183348,TY42404597,Harika yaa çok beğendim hamileyim severek kullanıyorum,harika yaa çok beğendim hamileyim severek kullanıyorum,5,pozitif,0,2025-09-02,7,,train
+UR0456162,TY88678242,çok güzelmiş oğlum gece gündüz ders çalışıyor,çok güzelmiş oğlum gece gündüz ders çalışıyor,5,pozitif,1,2025-11-13,7,,train
+UR0512464,TY2543106,Ürün güzel sağlam çalışıyor sadece çırpıcı biraz dandik gibi,ürün güzel sağlam çalışıyor sadece çırpıcı biraz dandik gibi,4,pozitif,2,2025-09-15,9,kalite,train
+UR0421189,TY283525043,Gayet güzel alınabilir,gayet güzel alınabilir,5,pozitif,2,2023-09-05,3,,val
+UR0197505,TY308670701,kalitesi ve yumuşak yapısı çok güzel tam bedeni alabilirsiniz teşekkürler 😍,kalitesi ve yumuşak yapısı çok güzel tam bedeni alabilirsiniz teşekkürler,5,pozitif,0,2023-01-30,10,kalite|beden,train
+UR0025659,TY346878869,aşırı beğendiğim sevdiğim bir model çanta alın aldırın,aşırı beğendiğim sevdiğim bir model çanta alın aldırın,5,pozitif,0,2024-03-17,8,,train
+UR0195611,TY109948882,çok güzel bir ürün dokusuda harika istediğim beden gelmiş kendi bedeninizi alın telefon kameram yüzünden rengi biraz farklı çıkmış ama gerçekte çok güzel,çok güzel bir ürün dokusuda harika istediğim beden gelmiş kendi bedeninizi alın telefon kameram yüzünden rengi biraz farklı çıkmış ama gerçekte çok güzel,5,pozitif,3,2023-01-03,23,beden,train
+UR0528327,TY96121599,3 yıldır bu markayı kullanıyoruz zaten herhangi bit sorun yaşamadığımız ve memnun olduğumuz için çeyizime aldım,3 yıldır bu markayı kullanıyoruz zaten herhangi bit sorun yaşamadığımız ve memnun olduğumuz için çeyizime aldım,5,pozitif,1,2025-09-01,16,,train
+UR0507238,TY313144913,Kardeşim için aldık idare eder bir ürün,kardeşim için aldık idare eder bir ürün,4,pozitif,0,2023-07-17,7,,train
+UR0301127,TY148847612,Gayet güzel ürün kendi bedeninizi tercih edebilirsiniz,gayet güzel ürün kendi bedeninizi tercih edebilirsiniz,5,pozitif,2,2024-07-06,7,beden,train
+UR0413086,TY120342335,Kıtaplar çok güzel umarım faydasını görürüz,kıtaplar çok güzel umarım faydasını görürüz,5,pozitif,1,2024-09-01,6,,train
+UR0385174,TY123241249,Paketleme çok iyi teşekkürler.,paketleme çok iyi teşekkürler,5,pozitif,0,2024-03-21,4,kargo,val
+UR0114365,TY320930611,kaliteli güzel bir ürün beğendim rengi de kalibi da çok hoş,kaliteli güzel bir ürün beğendim rengi de kalibi da çok hoş,5,pozitif,2,2023-03-24,11,kalite,train
+UR0381622,TY813530927,ürün güzel beğendim teşekkür ederim,ürün güzel beğendim teşekkür ederim,4,pozitif,2,2025-10-16,5,,val
+UR0449612,TY318863850,YKS Çalışanlar için gerçekten olmasa olmazlardan bir kitap,yks çalışanlar için gerçekten olmasa olmazlardan bir kitap,5,pozitif,0,2024-05-09,8,,test
+UR0008026,TY130588799,güzel değer,güzel değer,5,pozitif,0,2024-08-29,2,fiyat,train
+UR0046401,TY31870357,Erkek arkadaşıma hediye olarak aldım beğendik kullanışlı,erkek arkadaşıma hediye olarak aldım beğendik kullanışlı,4,pozitif,0,2023-12-05,7,kullanim,train
+UR0416096,TY195154076,"Hızlı teslimat, paketleme güzeldi.",hızlı teslimat paketleme güzeldi,5,pozitif,0,2024-03-19,4,kargo,train
+UR0487458,TY286274907,"MUHTEŞEM , yüksek lisans okuyan biri olarak tam lazım olduğu gibi bir çanta bayıldım fotoğrafta göründüğü gibi geldi 😍😍 fiyata göre gayet güzel.",muhteşem yüksek lisans okuyan biri olarak tam lazım olduğu gibi bir çanta bayıldım fotoğrafta göründüğü gibi geldi fiyata göre gayet güzel,5,pozitif,0,2025-03-11,21,fiyat|gorunum,train
+UR0254522,TY129998832,çok beğendim gayet rahat ve şik kendi bedeninizi alabilirsiniz,çok beğendim gayet rahat ve şik kendi bedeninizi alabilirsiniz,5,pozitif,0,2023-05-08,9,beden|kullanim,train
+UR0507396,TY313144913,güzeldi teşekkürler,güzeldi teşekkürler,5,pozitif,0,2024-02-21,2,,train
+UR0043770,TY778536574,Etek için istedim cok guzeller,etek için istedim cok guzeller,3,notr,1,2025-02-10,5,,train
+UR0005293,TY119174827,şık ve kaliteli,şık ve kaliteli,5,pozitif,0,2025-09-27,3,kalite|gorunum,train
+UR0404350,TY837155233,Ürün zaten ortada YouTube üzerinden bıyıklı matematiğin serisini izleyip 10 günde temelinizi geliştirebilirsiniz . ben 5 yıldızı kargo için verdim zili duymama Devamını Oku,ürün zaten ortada youtube üzerinden bıyıklı matematiğin serisini izleyip 10 günde temelinizi geliştirebilirsiniz ben 5 yıldızı kargo için verdim zili duymama devamını oku,5,pozitif,0,2025-10-23,23,kargo,train
+UR0048987,TY31870357,kayinbabam begendi tesekkur ederim,kayinbabam begendi tesekkur ederim,5,pozitif,0,2025-06-20,4,,test
+UR0122043,TY885411010,Tam bir pandora kalitesi şüphesiz alın,tam bir pandora kalitesi şüphesiz alın,5,pozitif,1,2024-12-02,6,kalite,train
+UR0447231,TY586003711,çocuklarım beğenerek eğlenceli bir sekilde etkinlik amaçlı yapıyorlar. tavsiye ederim,çocuklarım beğenerek eğlenceli bir sekilde etkinlik amaçlı yapıyorlar tavsiye ederim,5,pozitif,0,2024-12-25,10,,train
+UR0369395,TY641085197,ebatı küçük ama o kadar güzel ki ışıl ışıl yapıyo yapısı herkesin bildiği güneş kremi gibi ben çok severek kullanıyorum,ebatı küçük ama o kadar güzel ki ışıl ışıl yapıyo yapısı herkesin bildiği güneş kremi gibi ben çok severek kullanıyorum,5,pozitif,0,2024-03-31,20,,test
+UR0251905,TY286832590,Hızlı bir şekilde teslim edildi. Yazın rahatlıkla kullanılacak bir ürün on tarafının kendinden delikli olması spor ayakkabı da rahatlık Teşekkür ederim.,hızlı bir şekilde teslim edildi yazın rahatlıkla kullanılacak bir ürün on tarafının kendinden delikli olması spor ayakkabı da rahatlık teşekkür ederim,5,pozitif,3,2023-07-20,21,kargo|kullanim,train
+UR0443026,TY472866141,hediye için çok teşekkür ederim içeriğide gayet güzel istediğim gibi sorunsuz ve kısa zamanda elime ulaştı,hediye için çok teşekkür ederim içeriğide gayet güzel istediğim gibi sorunsuz ve kısa zamanda elime ulaştı,5,pozitif,2,2024-08-10,16,kargo,train
+UR0423578,TY305199325,Kesinlikle tavsiye ediyorum kalitesi içeriği çok iyi,kesinlikle tavsiye ediyorum kalitesi içeriği çok iyi,5,pozitif,0,2024-01-09,7,kalite,train
+UR0115260,TY799844700,Çok beğendim çok güzel be kullanışlı,çok beğendim çok güzel be kullanışlı,4,pozitif,1,2024-02-28,6,kullanim,test
+UR0382226,TY7103578,merikom sağolsun yeni kullanmaya başladım ins faydası olur 👌,merikom sağolsun yeni kullanmaya başladım ins faydası olur,5,pozitif,3,2024-07-01,8,,test
+UR0031410,TY160910480,göründüğü gibi geldi tavsiye ederim,göründüğü gibi geldi tavsiye ederim,5,pozitif,0,2024-10-06,5,,train
+UR0176380,TY697383275,Renkleri o kadar güzel ki.Benim ayağım 36 olduğu için biraz buyuk geldi; bol bol hediye veririm artık...,renkleri o kadar güzel ki benim ayağım 36 olduğu için biraz buyuk geldi bol bol hediye veririm artık,5,pozitif,0,2025-01-15,18,beden|gorunum,train
+UR0066428,TY782414154,Ürün görseldeki gibi rengi kalitesi çok güzel beğendim teşekkür ederim Monalisatoka 🤩,ürün görseldeki gibi rengi kalitesi çok güzel beğendim teşekkür ederim monalisatoka,5,pozitif,0,2024-10-12,11,kalite|gorunum,train
+UR0065019,TY346883630,Sacı yolmadan kolayca cıkarıyor harika,sacı yolmadan kolayca cıkarıyor harika,5,pozitif,0,2023-04-09,5,,train
+UR0352345,TY673823389,indirimden olunca stok yapıyorum çok güzel,indirimden olunca stok yapıyorum çok güzel,5,pozitif,2,2024-11-05,6,fiyat,train
+UR0283970,TY128499824,Rahat ve güzel paketlenmiş hediye için teşekkür ederim,rahat ve güzel paketlenmiş hediye için teşekkür ederim,5,pozitif,0,2023-07-29,8,kargo|kullanim,test
+UR0536100,TY61563374,Çok iyi güzelde kargo,çok iyi güzelde kargo,5,pozitif,0,2025-07-09,4,kargo,val
+UR0187973,TY36506729,Hoş rahat güzel aynı göründüğü gibi 7 aylık hamileyim 165 boyum 70 kiloyum bedeni güzel oldu,hoş rahat güzel aynı göründüğü gibi 7 aylık hamileyim 165 boyum 70 kiloyum bedeni güzel oldu,5,pozitif,0,2025-04-08,16,beden|kullanim,val
+UR0469808,TY680219055,"çok hafif, çok zarif ve çok güzel, harika düzleştiriyor bayıldım , alın aldırın.",çok hafif çok zarif ve çok güzel harika düzleştiriyor bayıldım alın aldırın,5,pozitif,0,2023-12-25,12,,train
+UR0408395,TY104198178,çok güzel bir ürün cocugma aldım kullaniyor,çok güzel bir ürün cocugma aldım kullaniyor,5,pozitif,0,2024-06-22,7,,test
+UR0199004,TY363712968,Baayıldıım kalitesi duruşu çok iyi yumuşacık,baayıldıım kalitesi duruşu çok iyi yumuşacık,5,pozitif,0,2023-01-30,6,kalite|gorunum,val
+UR0139984,TY303809039,Çok güzeller fotoğrafta göründüğü gibi,çok güzeller fotoğrafta göründüğü gibi,5,pozitif,0,2024-09-26,5,gorunum,train
+UR0308529,TY44292035,Ürünü çok beğendi. Kargo hızlı ve herşey için çok teşekkür ederim,ürünü çok beğendi kargo hızlı ve herşey için çok teşekkür ederim,5,pozitif,1,2023-07-22,11,kargo,train
+UR0319793,TY436164252,maskenin güzel bir kokusu var umarım cildime de iyi gelir gözenek sıklaştıcı hediye olarak gönderilmiş sanırım çok teşekkür ederim deneyeceğim 🫶🙏💕,maskenin güzel bir kokusu var umarım cildime de iyi gelir gözenek sıklaştıcı hediye olarak gönderilmiş sanırım çok teşekkür ederim deneyeceğim,5,pozitif,3,2023-12-07,20,kullanim,train
+UR0347629,TY88741299,güzel bir kokusu var,güzel bir kokusu var,5,pozitif,3,2025-09-15,4,kullanim,train
+UR0366279,TY208525561,ben koltuk altı terlemelere karşı kullanıyorum ve eski kullandığım büyük bir markadan farkı yok 👍🏼 herkese öneriyorum hiç bir koku olmuyor bunu kullanınca 👍�Devamını Oku,ben koltuk altı terlemelere karşı kullanıyorum ve eski kullandığım büyük bir markadan farkı yok herkese öneriyorum hiç bir koku olmuyor bunu kullanınca devamını oku,5,pozitif,1,2024-09-16,24,kullanim,train
+UR0059477,TY100474337,gayet guzek geldi,gayet guzek geldi,5,pozitif,0,2023-01-14,3,,test
+UR0249203,TY286832590,eşime aldım severek giyiyor yumuşak,eşime aldım severek giyiyor yumuşak,5,pozitif,0,2024-09-28,5,,train
+UR0187834,TY36506729,Çok güzel tam kalıp alınabilir,çok güzel tam kalıp alınabilir,4,pozitif,0,2024-08-26,5,beden,train
+UR0223810,TY375698543,çok iyi çoraplar,çok iyi çoraplar,5,pozitif,0,2025-01-08,3,,train
+UR0419079,TY64741412,çok memnun kaldım almanızı öneririm ayrıca hediye için çok teşekkür ederim ❤,çok memnun kaldım almanızı öneririm ayrıca hediye için çok teşekkür ederim,5,pozitif,3,2023-08-09,11,,train
+UR0169021,TY289359712,çok güzel yumuşacık,çok güzel yumuşacık,5,pozitif,0,2023-08-30,3,,val
+UR0409637,TY104198178,8 yaş yeğenime hediye aldım çok sevdi,8 yaş yeğenime hediye aldım çok sevdi,5,pozitif,0,2025-07-09,7,,val
+UR0400997,TY123832512,Çocuklarımla hem eğlenip hem öğreniyoruz her çocuğun kitaplığında olması gereken bir ürün,çocuklarımla hem eğlenip hem öğreniyoruz her çocuğun kitaplığında olması gereken bir ürün,5,pozitif,0,2025-05-27,12,,train
+UR0059425,TY100474337,Çok tatlıı,çok tatlıı,4,pozitif,1,2024-07-04,2,,test
+UR0542959,TY353625132,paketi güzel di fiyatına göre gayet iyi duruşu şık ama ne kadar sayanir bilmem,paketi güzel di fiyatına göre gayet iyi duruşu şık ama ne kadar sayanir bilmem,4,pozitif,0,2023-12-25,14,kargo|fiyat|gorunum,train
+UR0282842,TY128499824,Çok güzel bi ürün kusursuz elime ulaştı. Tercih ederim ayrıca hediyye için de teşekkür ederim❤️,çok güzel bi ürün kusursuz elime ulaştı tercih ederim ayrıca hediyye için de teşekkür ederim,5,pozitif,0,2023-12-01,15,kargo,train
+UR0372778,TY805657975,Çok iyi bir bb krem 2.1 tl kampanyasından 2 tane alabilirsiniz gönül rahatlığıyla sağlam hızlı güzel ürün,çok iyi bir bb krem 2 1 tl kampanyasından 2 tane alabilirsiniz gönül rahatlığıyla sağlam hızlı güzel ürün,5,pozitif,0,2025-01-28,18,kalite|kullanim,train
+UR0229436,TY38084207,Kızıma ve kendime aldım güzel yeride pamuklu bir ürün,kızıma ve kendime aldım güzel yeride pamuklu bir ürün,4,pozitif,0,2023-07-04,9,,train
+UR0238587,TY746556084,Orta kalınlık rahat bi jean tek sorun beden 160 by 54kg 36 aldım dar oldu 38 bol oldu 😒,orta kalınlık rahat bi jean tek sorun beden 160 by 54kg 36 aldım dar oldu 38 bol oldu,3,notr,0,2024-05-23,18,beden|kullanim,test
+UR0086949,TY808683122,Çok güzel bir çanta. Tek kusuru fermuarlı olmaması ama böyle de çok güzel. Fiyatı da çok çok uygun.,çok güzel bir çanta tek kusuru fermuarlı olmaması ama böyle de çok güzel fiyatı da çok çok uygun,4,pozitif,0,2025-12-03,18,fiyat,test
+UR0533342,TY98394315,Filiz özçeviren tavsiyesiyle annem için aldım çok memnun kaldı bütün yüz için kullanıyıruz,filiz özçeviren tavsiyesiyle annem için aldım çok memnun kaldı bütün yüz için kullanıyıruz,5,pozitif,1,2023-03-01,13,,val
+UR0222592,TY364296360,Teşekkür ederim çok beğendim paraya göre kaliteli,teşekkür ederim çok beğendim paraya göre kaliteli,5,pozitif,0,2024-12-05,7,kalite,val
+UR0182720,TY88298545,Yüksek bel çok rahat toparlıyor memnun kaldım bir daha ihtiyacım olduğunda alırım tekrar,yüksek bel çok rahat toparlıyor memnun kaldım bir daha ihtiyacım olduğunda alırım tekrar,5,pozitif,0,2023-05-17,13,kullanim,test
+UR0159080,TY51325257,oğluma aldim. kendini bedeni tam oldu ölçüsü malı kalitesi çok begendim. gayet güzel hergun okul için kullanıyor sicacik turuyor,oğluma aldim kendini bedeni tam oldu ölçüsü malı kalitesi çok begendim gayet güzel hergun okul için kullanıyor sicacik turuyor,5,pozitif,0,2023-09-19,19,kalite|beden,train
+UR0247116,TY758917759,Bence güzel bir ürün ben aldığımda 400 liraydı. Tek sorun bence likralı bir kumaşı olduğu için aşırı derecede göbek belli ediyor,bence güzel bir ürün ben aldığımda 400 liraydı tek sorun bence likralı bir kumaşı olduğu için aşırı derecede göbek belli ediyor,4,pozitif,1,2024-10-19,21,kalite,test
+UR0219827,TY226159719,"Fiyat performans ürünü. Spor bir ceket, kollarını ister kıvırıp ister düz siyah kullanabilirsiniz. Arkadaşıma aldım, beğendi. Boyu 155 kilosu da 50 civarı",fiyat performans ürünü spor bir ceket kollarını ister kıvırıp ister düz siyah kullanabilirsiniz arkadaşıma aldım beğendi boyu 155 kilosu da 50 civarı,4,pozitif,0,2024-03-17,22,fiyat,train
+UR0108636,TY190170317,Kendisi güzel içindeki hem küçük hemde kalitesiz gibi duruyo,kendisi güzel içindeki hem küçük hemde kalitesiz gibi duruyo,4,pozitif,1,2025-11-10,9,kalite,train
+UR0044099,TY206628666,Gayet güzel ve kaliteli çok beğendim,gayet güzel ve kaliteli çok beğendim,5,pozitif,0,2023-05-29,6,kalite,train
+UR0151625,TY741425668,çok kullanışlı bebeğinizin eşyalarını taşımak çok rahatlatıyor,çok kullanışlı bebeğinizin eşyalarını taşımak çok rahatlatıyor,5,pozitif,0,2025-02-08,7,kullanim,train
+UR0301154,TY415751393,güzel pantolon. yumuşak bir kot .,güzel pantolon yumuşak bir kot,5,pozitif,0,2025-12-03,5,,test
+UR0202064,TY308670701,kumaşı gayet yumuşak bedenide tam oldu çok beğendim,kumaşı gayet yumuşak bedenide tam oldu çok beğendim,5,pozitif,0,2024-12-18,8,kalite|beden,train
+UR0217227,TY645303225,2.kez sipariş verdik. Gerçekten güzel.,2 kez sipariş verdik gerçekten güzel,5,pozitif,0,2025-01-23,6,,train
+UR0142598,TY760985542,Çok beğendim gümüşünü de aldım teşekkürler,çok beğendim gümüşünü de aldım teşekkürler,5,pozitif,1,2024-09-10,6,,val
+UR0263141,TY750015435,kesinlikle bir hatta iki beden buyuk alinmali xs giyiyorum amma m aldim chox guzel oldu chox da beyendim🙏🏻,kesinlikle bir hatta iki beden buyuk alinmali xs giyiyorum amma m aldim chox guzel oldu chox da beyendim,5,pozitif,0,2023-11-23,18,beden,train
+UR0249524,TY286832590,renkleri çok güzel çocuklarıma aldım çok beğendiler yine sipariş vereceğim,renkleri çok güzel çocuklarıma aldım çok beğendiler yine sipariş vereceğim,5,pozitif,1,2023-09-10,10,gorunum,train
+UR0054012,TY327326374,Çok güzel teşekkür ederim rengine bayıldım🙏,çok güzel teşekkür ederim rengine bayıldım,5,pozitif,0,2025-02-16,6,,train
+UR0101266,TY778536514,ürun kaliteli vede guzel kesinlikle tavsiye ediyorumm gorseldeki gibi hicbir fatklilik yokk tahatlikla alinabilir,ürun kaliteli vede guzel kesinlikle tavsiye ediyorumm gorseldeki gibi hicbir fatklilik yokk tahatlikla alinabilir,5,pozitif,0,2024-10-03,14,kalite,train
+UR0021884,TY732018986,Paketlemesi ve kalitesi harikaydı♥️ Kaliteside ayrıca muazzam parfümün kokusu baya kalıcı 🫶🏼,paketlemesi ve kalitesi harikaydı kaliteside ayrıca muazzam parfümün kokusu baya kalıcı,5,pozitif,0,2025-02-16,11,kargo|kalite|kullanim,train
+UR0338259,TY741191337,Göz çevremi düzenli kullanımda aydınlattı nemlendirmesi de oldukça başarılı teşekkür ederim,göz çevremi düzenli kullanımda aydınlattı nemlendirmesi de oldukça başarılı teşekkür ederim,5,pozitif,0,2023-09-04,11,,train
+UR0397532,TY138203087,Sürekli kullanıyorum kahve renginide aldım,sürekli kullanıyorum kahve renginide aldım,5,pozitif,1,2023-06-19,5,,val
+UR0077627,TY4422282,ürünü beklediğim gibi geldi teşekkürler,ürünü beklediğim gibi geldi teşekkürler,5,pozitif,0,2023-07-04,5,,train
+UR0496134,TY723791701,Fiyatına göre harika bir ürün çıktı beklentimden daha da iyi tereddütlerim vardı ama hiç tereddüt edecek bişey yokmuş tereddüt etmeden alın aldırın her bayanın Devamını Oku,fiyatına göre harika bir ürün çıktı beklentimden daha da iyi tereddütlerim vardı ama hiç tereddüt edecek bişey yokmuş tereddüt etmeden alın aldırın her bayanın devamını oku,5,pozitif,3,2024-06-10,26,fiyat,train
+UR0455688,TY371923305,biraz kötü kokuyor ama sorunsuz geldi,biraz kötü kokuyor ama sorunsuz geldi,5,pozitif,0,2025-05-28,6,kullanim,train
+UR0107235,TY444770884,Güzel fiyatına göre kaliteli duruyor derisi kaliteli,güzel fiyatına göre kaliteli duruyor derisi kaliteli,5,pozitif,2,2023-01-30,7,kalite|fiyat,train
+UR0268202,TY322910602,çok güzel çok beğendim fiyatı da uygun,çok güzel çok beğendim fiyatı da uygun,5,pozitif,0,2023-01-26,7,fiyat,train
+UR0533453,TY98394315,iyiki almışım,iyiki almışım,5,pozitif,1,2024-10-03,2,,train
+UR0507932,TY68361137,hızlı şarj ediyor fakat yavaş şarj oluyor onun dışında güzel,hızlı şarj ediyor fakat yavaş şarj oluyor onun dışında güzel,5,pozitif,0,2023-12-15,10,kullanim,train
+UR0095388,TY41808907,kutusu özenli gönderilmemiş mendilii birşeyi yoktu malesef beyenmedim,kutusu özenli gönderilmemiş mendilii birşeyi yoktu malesef beyenmedim,5,pozitif,2,2025-10-22,8,,train
+UR0492967,TY35509789,günlük için kullanışlı çekim gücü güzel çekiyor beğendim herkese tavsiye ediyorum,günlük için kullanışlı çekim gücü güzel çekiyor beğendim herkese tavsiye ediyorum,5,pozitif,0,2023-12-23,11,kullanim,train
+UR0125826,TY221688114,Yüzükleri heyecanla bekliyordum geldiler ve çok güzeller 2 tane ayarlanabilir olan yüzükler pek sağlam olmasa da diğer 8 yüzük harika teşekkür ederim 🥰🥰,yüzükleri heyecanla bekliyordum geldiler ve çok güzeller 2 tane ayarlanabilir olan yüzükler pek sağlam olmasa da diğer 8 yüzük harika teşekkür ederim,5,pozitif,1,2023-02-09,22,kalite,train
+UR0467723,TY344517304,çok çok çok iyi paketleme harika sorunsuz ulaştı teşekkür ederim ☺️,çok çok çok iyi paketleme harika sorunsuz ulaştı teşekkür ederim,5,pozitif,0,2024-06-05,10,kargo,val
+UR0024855,TY346878869,çok güzel içi gayet geniş beğendim,çok güzel içi gayet geniş beğendim,5,pozitif,0,2025-05-12,6,,test
+UR0034946,TY361278224,kardeşime hediye aldım baya güzel,kardeşime hediye aldım baya güzel,5,pozitif,0,2024-03-07,5,,train
+UR0329054,TY103702,Çok güzel ve uygun fiyata aldım,çok güzel ve uygun fiyata aldım,5,pozitif,0,2023-02-04,6,fiyat,train
+UR0008678,TY212139664,Cok begendim teşekkürler,cok begendim teşekkürler,5,pozitif,0,2023-02-03,3,,train
+UR0344533,TY167311621,çok sevdiğim bir ürün tavsiye üzerine almıştım saçlarım da yoğun bir şekilde dökülme vardı şimdi saçlarım daha gürleşti ve kısa sürede uzadı çok memnunum,çok sevdiğim bir ürün tavsiye üzerine almıştım saçlarım da yoğun bir şekilde dökülme vardı şimdi saçlarım daha gürleşti ve kısa sürede uzadı çok memnunum,5,pozitif,0,2023-01-10,24,,val
+UR0169945,TY289359712,gayet kaliteliler,gayet kaliteliler,5,pozitif,0,2023-07-05,2,kalite,train
+UR0190503,TY192288850,elbisemin içine uygun bir şey bulamıyordum sonunda buldum aşırı dar olmasına rağmen hiç gözükmüyorr bayıldımm tşkkk,elbisemin içine uygun bir şey bulamıyordum sonunda buldum aşırı dar olmasına rağmen hiç gözükmüyorr bayıldımm tşkkk,5,pozitif,0,2024-06-01,16,beden,train
+UR0479797,TY717630074,Smart Özellikli Tv'miz için.aldik. Android e geçiş yapmış olduk hemen İnat TV'yi de kurdum.istediginiz Apk yı Usb üzerinden yükleyip kurabilirsiniz.Benim televiDevamını Oku,smart özellikli tv miz için aldik android e geçiş yapmış olduk hemen inat tv yi de kurdum istediginiz apk yı usb üzerinden yükleyip kurabilirsiniz benim televidevamını oku,5,pozitif,0,2024-11-09,27,,train
+UR0532803,TY61563374,Çok iyi ve kargolama çok iyiydi özenliydi,çok iyi ve kargolama çok iyiydi özenliydi,5,pozitif,0,2023-09-21,7,kargo,test
+UR0041232,TY320044976,Paketleme güzeldi.Kargo hızlıydı.,paketleme güzeldi kargo hızlıydı,5,pozitif,0,2023-08-03,4,kargo,train
+UR0206888,TY269626115,Çok güzel geldi beğendik,çok güzel geldi beğendik,5,pozitif,0,2023-05-15,4,,val
+UR0317044,TY436164252,akneli cildime en iyi gelen maske oldu haftada 2 kez kullanıyorum pürüzsüz ve canlı bir cilde kavuşuyorum.,akneli cildime en iyi gelen maske oldu haftada 2 kez kullanıyorum pürüzsüz ve canlı bir cilde kavuşuyorum,5,pozitif,0,2023-01-04,17,,train
+UR0426453,TY305199325,3 yaş oğlum çok sevdi.,3 yaş oğlum çok sevdi,5,pozitif,0,2023-06-21,5,,train
+UR0051964,TY787747307,çantanın kalitesi çok iyi çok beğendim,çantanın kalitesi çok iyi çok beğendim,5,pozitif,1,2025-01-01,6,kalite,train
+UR0026097,TY640147388,Bu fiyata çok iyi,bu fiyata çok iyi,5,pozitif,0,2024-11-16,4,fiyat,train
+UR0254663,TY129998832,ablam için almıştım çok beğendi,ablam için almıştım çok beğendi,5,pozitif,0,2024-07-07,5,,train
+UR0503530,TY312889140,ürün gayet güzel memnun kaldık tavsiye ederiz.,ürün gayet güzel memnun kaldık tavsiye ederiz,4,pozitif,0,2025-02-09,7,,train
+UR0525064,TY346055177,Çok başarılı,çok başarılı,5,pozitif,1,2025-05-07,2,,test
+UR0428896,TY752658294,Güzel kitap çıkmış sorular hep bir arada,güzel kitap çıkmış sorular hep bir arada,5,pozitif,0,2024-01-09,7,,test
+UR0537096,TY61563374,güzel ürün fena değil,güzel ürün fena değil,5,pozitif,1,2024-11-30,4,,val
+UR0485689,TY286274907,Abime hediye aldım gayet güzeldi,abime hediye aldım gayet güzeldi,5,pozitif,0,2024-04-17,5,,test
+UR0324780,TY37119219,herkesin begendigi çiceksi hafif ama kalıcı bir koku indirime girmisken hemen stokladim severek kullanıyorum,herkesin begendigi çiceksi hafif ama kalıcı bir koku indirime girmisken hemen stokladim severek kullanıyorum,5,pozitif,0,2023-12-18,14,fiyat|kullanim,test
+UR0104271,TY739444196,Fiyat performans ürünü ince biraz ama indirimde aldım kullanılır,fiyat performans ürünü ince biraz ama indirimde aldım kullanılır,5,pozitif,0,2025-03-08,9,fiyat,val
+UR0060467,TY320205386,Çok beğendim çok amaçlı kullanılıyor her türlü çantaya sığar yumuşak olması daha hoşuma gitti aradığım cüzdanı buldum.,çok beğendim çok amaçlı kullanılıyor her türlü çantaya sığar yumuşak olması daha hoşuma gitti aradığım cüzdanı buldum,5,pozitif,3,2025-04-05,17,,train
+UR0532146,TY31175044,Patronuma aldım kullanışlı ürün,patronuma aldım kullanışlı ürün,5,pozitif,0,2023-11-07,4,kullanim,train
+UR0374821,TY5973659,Güzel ve kaliteli bir ürün. Fiyatı da benim aldığıma göre çok uygundu.,güzel ve kaliteli bir ürün fiyatı da benim aldığıma göre çok uygundu,5,pozitif,0,2023-04-23,12,kalite|fiyat,train
+UR0413236,TY120342335,quzel beğendim,quzel beğendim,4,pozitif,0,2024-12-09,2,,val
+UR0252421,TY770026924,Kesinlikle müko 😊 kilolu bir kadın olmama rağmen çok güzel durdu 😊,kesinlikle müko kilolu bir kadın olmama rağmen çok güzel durdu,5,pozitif,0,2024-03-18,10,,train
+UR0049792,TY787747307,Arkadaşıma doğum günü hediyesi almıştım çok beğendi zaten istediği bi çantaydı çok kaliteli ve kargo hızlıydı,arkadaşıma doğum günü hediyesi almıştım çok beğendi zaten istediği bi çantaydı çok kaliteli ve kargo hızlıydı,5,pozitif,0,2024-04-13,16,kargo|kalite,train
+UR0434462,TY119231625,Kartlar çok kaliteli bayıldım 😍😍,kartlar çok kaliteli bayıldım,5,pozitif,1,2023-10-10,4,kalite,test
+UR0289658,TY357929632,Kız kardeşime aldım gayet memnun kaldı kargo vs gayet özenliydi,kız kardeşime aldım gayet memnun kaldı kargo vs gayet özenliydi,5,pozitif,0,2023-03-19,10,kargo,train
+UR0459152,TY365785366,"yeğenim için aldım,beğendik.",yeğenim için aldım beğendik,5,pozitif,0,2023-08-09,4,,test
+UR0007686,TY212139664,muhteşem ötesi bişey sürekli bunları takıp dolaşıyorum renkler ve boyut çok iyi istediğim gibi kocamanlar çok sıkmıyor ama problem değil bu fiyata mutlaka alın Devamını Oku,muhteşem ötesi bişey sürekli bunları takıp dolaşıyorum renkler ve boyut çok iyi istediğim gibi kocamanlar çok sıkmıyor ama problem değil bu fiyata mutlaka alın devamını oku,5,pozitif,0,2023-05-01,26,fiyat|gorunum,train
+UR0028448,TY160910480,Güzel beğendim ben erkek arkadaşıma doğum günü hediyesi olarak aldım,güzel beğendim ben erkek arkadaşıma doğum günü hediyesi olarak aldım,4,pozitif,0,2024-04-25,10,,train
+UR0153585,TY741425668,Rengi çok güzel kaliteli,rengi çok güzel kaliteli,5,pozitif,0,2025-08-11,4,kalite,train
+UR0332118,TY782969121,sivilceleri söndürüyor beğendim alın,sivilceleri söndürüyor beğendim alın,1,negatif,3,2025-08-05,4,,train
+UR0545018,TY645239243,Allah hepinizin yardımcısı olsun,allah hepinizin yardımcısı olsun,5,pozitif,0,2023-02-09,4,,train
+UR0125938,TY221688114,Oldukça kaliteli ürünleri olan bir mağaza gayet memnunum suan için,oldukça kaliteli ürünleri olan bir mağaza gayet memnunum suan için,5,pozitif,0,2023-03-26,10,kalite|satici,train
+UR0161283,TY339026710,güzel beğendim,güzel beğendim,4,pozitif,0,2023-10-24,2,,train
+UR0404796,TY258402346,kızıma aldım iyi olduğunu söyledi,kızıma aldım iyi olduğunu söyledi,5,pozitif,0,2023-01-28,5,,train
+UR0004592,TY119174827,Çok şık ve sağlam bir gözlük,çok şık ve sağlam bir gözlük,5,pozitif,2,2023-05-26,6,kalite|gorunum,train
+UR0476258,TY776896321,"Kesinlikle çok güzel. Biricik kızıma aldım. Çok beğendi. O beğenince dünyalar benim oldu. Ama hakikaten de fiyatından çok daha iyi, kullanışlı ve şık bir ürün. Devamını Oku",kesinlikle çok güzel biricik kızıma aldım çok beğendi o beğenince dünyalar benim oldu ama hakikaten de fiyatından çok daha iyi kullanışlı ve şık bir ürün devamını oku,5,pozitif,0,2025-01-24,27,fiyat|gorunum|kullanim,train
+UR0326155,TY474728905,Henüz kullanmadım ürün dün elime ulaştı kullandıktan sonra yorumumu tekrar güncelleyeceğim,henüz kullanmadım ürün dün elime ulaştı kullandıktan sonra yorumumu tekrar güncelleyeceğim,5,pozitif,0,2024-10-31,11,kargo,train
+UR0420411,TY64741412,Çok hızlı ve sorunsuz geldi kesinlikle tavsiye ederim,çok hızlı ve sorunsuz geldi kesinlikle tavsiye ederim,5,pozitif,1,2024-09-27,8,,train
+UR0527464,TY96121599,Tam bir fiyat performans ürünü. Hem anneme hem kendime aldım.,tam bir fiyat performans ürünü hem anneme hem kendime aldım,5,pozitif,0,2025-11-24,10,fiyat,test
+UR0212083,TY760501571,güzel bi urun,güzel bi urun,5,pozitif,0,2025-01-06,3,,train
+UR0381661,TY813530927,Ürün elime ulaştı ilk defa denicem mikanın önerisi ile aldım,ürün elime ulaştı ilk defa denicem mikanın önerisi ile aldım,4,pozitif,1,2025-09-23,10,kargo,train
+UR0512524,TY54850718,"Radyom çok güzel bir şekilde elime ulaştı. Sesi,boyutu çok ideal. 3 günde teslim edildi. Kargo hızlıydı. Ayrıca kırık da değildi. Hediye olarak göndermiştim çokDevamını Oku",radyom çok güzel bir şekilde elime ulaştı sesi boyutu çok ideal 3 günde teslim edildi kargo hızlıydı ayrıca kırık da değildi hediye olarak göndermiştim çokdevamını oku,5,pozitif,1,2024-02-16,26,kargo|kullanim,train
+UR0285288,TY128499824,güzel bir ürün baya dik durdurtuyor ayarlanabilir herkeze olur,güzel bir ürün baya dik durdurtuyor ayarlanabilir herkeze olur,4,pozitif,0,2023-11-23,9,,train
+UR0528170,TY31058642,istediğimiz gibi geldi aparatları da tam kargosu gayet hızlıydı,istediğimiz gibi geldi aparatları da tam kargosu gayet hızlıydı,5,pozitif,1,2025-09-28,9,kargo,val
+UR0048894,TY74439213,Beğenmedim iade,beğenmedim iade,1,negatif,1,2025-07-29,2,satici,test
+UR0164938,TY652719507,S beden aldım tam oldu çok rahat,s beden aldım tam oldu çok rahat,5,pozitif,0,2024-02-17,7,beden|kullanim,train
+UR0056548,TY327326374,Hayatım boyunca aldığım en güzel cüzdan olabilir kesinlikle almalısınız,hayatım boyunca aldığım en güzel cüzdan olabilir kesinlikle almalısınız,5,pozitif,1,2023-02-21,9,,train
+UR0038869,TY320044976,İndirimde 7 set aldım hediye etmek için çok iyi kaliteli ve sıkı tutuyor saçı,indirimde 7 set aldım hediye etmek için çok iyi kaliteli ve sıkı tutuyor saçı,5,pozitif,0,2025-02-12,14,kalite|fiyat,train
+UR0074538,TY457048633,beklediğime göre kalitesiz fazla kotu,beklediğime göre kalitesiz fazla kotu,4,pozitif,0,2024-03-07,5,kalite,train
+UR0543787,TY47088279,görselin aynısı iyi fiyat iş görür 2 adet aldik çok para vermeye gerek yok herkese tavsiye ederim,görselin aynısı iyi fiyat iş görür 2 adet aldik çok para vermeye gerek yok herkese tavsiye ederim,5,pozitif,0,2023-12-14,17,fiyat|gorunum,train
+UR0297707,TY112791546,yumuşaq kaliteli güzel,yumuşaq kaliteli güzel,5,pozitif,0,2023-11-14,3,kalite,test
+UR0251199,TY70205319,bir beden büyük alınabilir onun dışında hızlı geldi ve çok güzel,bir beden büyük alınabilir onun dışında hızlı geldi ve çok güzel,4,pozitif,0,2024-11-08,11,kargo|beden,train
+UR0049079,TY836317872,çok güzel tam istediğim gibi geldi,çok güzel tam istediğim gibi geldi,5,pozitif,0,2025-07-02,6,,train
+UR0002528,TY119174827,çokk beğendim aynı göründüğü gibi,çokk beğendim aynı göründüğü gibi,5,pozitif,0,2023-04-01,5,,train
+UR0154434,TY765798749,ürün çok güzel şık duruyor,ürün çok güzel şık duruyor,5,pozitif,0,2024-02-05,5,gorunum,val
+UR0532555,TY61563374,çok güzel kullanışlı alınır.,çok güzel kullanışlı alınır,5,pozitif,0,2025-12-05,4,kullanim,train
+UR0221474,TY364296360,ürünü arkadaşıma hediye aldım bayıldı çok güzel teşekkürler 😊,ürünü arkadaşıma hediye aldım bayıldı çok güzel teşekkürler,5,pozitif,0,2024-01-24,8,,train
+UR0117642,TY799844700,Ürün gayet iyi tavsiye ediyorum büyük ve güzel,ürün gayet iyi tavsiye ediyorum büyük ve güzel,5,pozitif,1,2025-09-27,8,,train
+UR0116268,TY799844700,ürün çok güzel tahmin ettiğimden de iyi geldi kalitesi güzel,ürün çok güzel tahmin ettiğimden de iyi geldi kalitesi güzel,5,pozitif,0,2024-10-18,10,kalite,train
+UR0345714,TY167311621,Çok güzel kokuyor yumuşacık yapıyor ilk yıkamada bile,çok güzel kokuyor yumuşacık yapıyor ilk yıkamada bile,5,pozitif,0,2023-04-16,8,kullanim,train
+UR0322763,TY472903893,ürün güzel ama sonlara doğru yapısı değişiyor,ürün güzel ama sonlara doğru yapısı değişiyor,4,pozitif,0,2025-10-24,7,,train
+UR0123116,TY271052205,cok kaliteliler sıkı tutuyorlar,cok kaliteliler sıkı tutuyorlar,5,pozitif,0,2023-01-05,4,kalite,train
+UR0277929,TY89234145,Arkadaşımın önerisiyle aldım kumaşı ve duruşunu çok beğendim her şey ile kombinlenebilecek kurtarıcı bir parça,arkadaşımın önerisiyle aldım kumaşı ve duruşunu çok beğendim her şey ile kombinlenebilecek kurtarıcı bir parça,5,pozitif,0,2023-06-14,15,kalite|gorunum,train
+UR0240069,TY45312975,Çok beğendim ayni renkler gönderilmiş. Oldukça kullanışlı tam beden alınabilir,çok beğendim ayni renkler gönderilmiş oldukça kullanışlı tam beden alınabilir,5,pozitif,0,2023-12-02,10,beden|gorunum|kullanim,val
+UR0390598,TY85035,Urunu daha onceden kullanıyıdum ama 200 ml lıgı o 3 bucuk ay 4 ay kadar gıttı ıkı kısı kulanmamıza ragmen bu daha fazla gıder,urunu daha onceden kullanıyıdum ama 200 ml lıgı o 3 bucuk ay 4 ay kadar gıttı ıkı kısı kulanmamıza ragmen bu daha fazla gıder,5,pozitif,0,2025-06-27,24,,train
+UR0511094,TY54850718,ürün sorunsuz bir şekilde elime ulaştı teşekkür ederim,ürün sorunsuz bir şekilde elime ulaştı teşekkür ederim,4,pozitif,3,2023-02-18,8,kargo,val
+UR0126670,TY301317550,mükemmel kalitedeler,mükemmel kalitedeler,5,pozitif,0,2023-05-30,2,kalite,train
+UR0463625,TY101159275,Güzel ama cırt cırtları biraz daha büyük olmalıydı tam yapışmıyor. Teşekkürler,güzel ama cırt cırtları biraz daha büyük olmalıydı tam yapışmıyor teşekkürler,5,pozitif,1,2024-01-25,11,,train
+UR0490874,TY672471753,Problemsiz iPhone 15plus a bağalanmış kızım çok beğendi oğluma da sipariş verdim kahve için teşekkür ederim,problemsiz iphone 15plus a bağalanmış kızım çok beğendi oğluma da sipariş verdim kahve için teşekkür ederim,5,pozitif,2,2024-07-31,16,,train
+UR0436976,TY309333666,cocuklarim için aldım çok güzel bi aktivite,cocuklarim için aldım çok güzel bi aktivite,5,pozitif,0,2022-12-16,7,,test
+UR0306155,TY754862673,Süper harika,süper harika,5,pozitif,0,2025-03-01,2,,train
+UR0140732,TY235503377,ürün çok güzel saçlarım yanmıyo artık,ürün çok güzel saçlarım yanmıyo artık,5,pozitif,2,2024-12-31,6,,train
+UR0027049,TY160334999,harika bir ürün annem için hediye almıştım hızlı kargo için teşekkür ederim,harika bir ürün annem için hediye almıştım hızlı kargo için teşekkür ederim,5,pozitif,1,2023-06-08,12,kargo,train
+UR0376178,TY800969171,Duzenli kullanamiyorum ama saci yaglandirmiyor bu bule yeterli,duzenli kullanamiyorum ama saci yaglandirmiyor bu bule yeterli,5,pozitif,0,2024-05-01,8,,train
+UR0076521,TY785372019,hızlı geldi teşekkürler,hızlı geldi teşekkürler,4,pozitif,0,2025-01-30,3,kargo,train
+UR0004241,TY286232110,çok iyi şık,çok iyi şık,5,pozitif,0,2024-06-05,3,gorunum,test
+UR0194132,TY251799085,çok hoşuma gitti fotoğrafta göründüğü gibi geldi,çok hoşuma gitti fotoğrafta göründüğü gibi geldi,5,pozitif,3,2023-11-18,7,gorunum,train
+UR0270141,TY329968057,1 b3den küçük alinilabilir.Rengi bu kdr canlı değil soluk bir kahve.ama rahat kalip.tavsiye ederim,1 b3den küçük alinilabilir rengi bu kdr canlı değil soluk bir kahve ama rahat kalip tavsiye ederim,5,pozitif,0,2023-11-16,17,kullanim,train
+UR0182885,TY88298545,1 beden büyük aldım iyi oldu,1 beden büyük aldım iyi oldu,5,pozitif,0,2023-09-12,6,beden,train
+UR0265663,TY750015435,Daha önce siyahını da almıştım severek giyiyorum tek dikkat edilmesi gereken bir beden büyük almak bence,daha önce siyahını da almıştım severek giyiyorum tek dikkat edilmesi gereken bir beden büyük almak bence,5,pozitif,0,2024-03-16,16,beden,train
+UR0125385,TY301317550,Ürünüm geldi çok güzel aynı göründüğü gibi kaliteli tavsiye ederim,ürünüm geldi çok güzel aynı göründüğü gibi kaliteli tavsiye ederim,5,pozitif,3,2023-06-02,10,kalite,train
+UR0484737,TY286274907,arkadaşıma hediye aldim oldukça kullanışlı ve fiyat performans ürünü,arkadaşıma hediye aldim oldukça kullanışlı ve fiyat performans ürünü,5,pozitif,0,2023-02-18,9,fiyat|kullanim,train
+UR0274692,TY263785883,yumuşacık sıcak tutuyor,yumuşacık sıcak tutuyor,5,pozitif,0,2023-02-05,3,,train
+UR0283725,TY750123249,Çok beğendim bir beden büyük alınmalı yorumları için teşekkürler,çok beğendim bir beden büyük alınmalı yorumları için teşekkürler,5,pozitif,0,2025-06-08,9,beden,val
+UR0473240,TY680219055,Çok güzel düzleştirici,çok güzel düzleştirici,5,pozitif,0,2023-10-31,3,,train
+UR0244161,TY164607327,Günlük giyilir hos,günlük giyilir hos,5,pozitif,0,2023-10-27,3,,val
+UR0400136,TY283363054,Oğlum büyüdükçe her yaşına göre yenisini aldım çok memnunum çok güzel eğlendi öğrendi kaliteli vakit geçirdi,oğlum büyüdükçe her yaşına göre yenisini aldım çok memnunum çok güzel eğlendi öğrendi kaliteli vakit geçirdi,5,pozitif,0,2025-09-30,16,kalite,train
+UR0258047,TY251143527,Yanlış ürün gönderildi,yanlış ürün gönderildi,1,negatif,0,2025-05-05,3,,train
+UR0273630,TY263785883,boyum 155 kilom 49 normalde s giyiyorum m beden aldım çok iyi oldu bir beden büyük almanızı tavsiye ederim,boyum 155 kilom 49 normalde s giyiyorum m beden aldım çok iyi oldu bir beden büyük almanızı tavsiye ederim,5,pozitif,0,2023-11-14,19,beden,train
+UR0160833,TY86619175,çok beğendim kalitesi ve lastikleri çok iyi ayrıca kısa sürede ulaştı,çok beğendim kalitesi ve lastikleri çok iyi ayrıca kısa sürede ulaştı,5,pozitif,0,2022-12-20,11,kargo|kalite,train
+UR0199455,TY311093681,aşırı güzeller yumuşacık ve bedenleri çok güzel. hem kendime hem arkadaşıma aldım o da çok çok memnunn,aşırı güzeller yumuşacık ve bedenleri çok güzel hem kendime hem arkadaşıma aldım o da çok çok memnunn,5,pozitif,0,2023-04-05,17,beden,train
+UR0448270,TY790178927,bebeğim 1 yaşında gelişimine katkı sağlaması için aldım çok güzel,bebeğim 1 yaşında gelişimine katkı sağlaması için aldım çok güzel,5,pozitif,0,2025-05-15,10,kalite,train
+UR0208052,TY121342379,Ben çok beğendimi,ben çok beğendimi,5,pozitif,1,2023-01-28,3,,train
+UR0175610,TY758919517,tam beden alabilirsiniz.cok guzel bitlenmedi kumasin dokusu falan cok guzel.yumusacik.yikayinca rengi de solmadi.tavsiye ederim,tam beden alabilirsiniz cok guzel bitlenmedi kumasin dokusu falan cok guzel yumusacik yikayinca rengi de solmadi tavsiye ederim,5,pozitif,0,2025-11-06,18,beden,test
+UR0475261,TY776896321,"Merhaba kızım için almıştım çok beğendik iyi ki almışım Tereddüt etmeden alabilirsiniz. Trendyola,satıcıya ve kargoya sonsuz teşekkürler.. 🥰🙏",merhaba kızım için almıştım çok beğendik iyi ki almışım tereddüt etmeden alabilirsiniz trendyola satıcıya ve kargoya sonsuz teşekkürler,5,pozitif,2,2025-07-16,18,kargo|satici,train
+UR0180874,TY42404597,çok beğendim paketleme hijyenik ve çok güzel. alt karını toparlıyor ve kiafetten belli olmuyor on numara eskidikçe alacağım tek ürün budur tam beden alınmalı,çok beğendim paketleme hijyenik ve çok güzel alt karını toparlıyor ve kiafetten belli olmuyor on numara eskidikçe alacağım tek ürün budur tam beden alınmalı,5,pozitif,0,2023-09-02,24,kargo|beden,train
+UR0485671,TY286274907,alacaklar sağını solunu düşünmesin. bir anlık kafama esti sipariş ettim. ama ürünü gördüğümde gerçekten iyi ki sipariş etmişim dedim. öncelikle sağlam bir çantaDevamını Oku,alacaklar sağını solunu düşünmesin bir anlık kafama esti sipariş ettim ama ürünü gördüğümde gerçekten iyi ki sipariş etmişim dedim öncelikle sağlam bir çantadevamını oku,5,pozitif,0,2023-11-23,24,kalite,train
+UR0116826,TY320930611,Çok güzel düğün için aldım yazın gümüş ayakkabılarla çok güzel olacak,çok güzel düğün için aldım yazın gümüş ayakkabılarla çok güzel olacak,4,pozitif,1,2023-05-28,11,,train
+UR0371546,TY641085197,ben makyaj altı kullanımı için aldım makyajımı parlak gösteriyor güzel emiliyo kusma yapmıyor topaklanmıyo sevdim başarılı ürün,ben makyaj altı kullanımı için aldım makyajımı parlak gösteriyor güzel emiliyo kusma yapmıyor topaklanmıyo sevdim başarılı ürün,5,pozitif,3,2023-06-17,17,,train
+UR0437665,TY771204501,kaliteli çok iyi,kaliteli çok iyi,5,pozitif,0,2024-11-04,3,kalite,train
+UR0029275,TY768659314,bugün kargo geldi çok teşekkür ederim tekrardan görüşmek dileğiyle iyi günler dilerim size kalite tokalar çok memnun kaldım herkese tavsiye ederim,bugün kargo geldi çok teşekkür ederim tekrardan görüşmek dileğiyle iyi günler dilerim size kalite tokalar çok memnun kaldım herkese tavsiye ederim,5,pozitif,1,2024-03-27,21,kargo|kalite,train
+UR0285683,TY329980272,Cidden 350 tlye alabileceğim en tatlı parça. Cidden kurtarıcı sadece biraz ince mevsimlik. Kargo hızlıydı ve tertemiz geldi teşekkürler,cidden 350 tlye alabileceğim en tatlı parça cidden kurtarıcı sadece biraz ince mevsimlik kargo hızlıydı ve tertemiz geldi teşekkürler,5,pozitif,0,2024-12-16,19,kargo,train
+UR0114577,TY320930611,bence hem şık hem de ucuz fotoğraf takinden daha ışıltılı,bence hem şık hem de ucuz fotoğraf takinden daha ışıltılı,5,pozitif,1,2024-02-09,10,fiyat|gorunum,train
+UR0545503,TY639426459,cok kulanisli kyk icin aldim kolaylik sagladi,cok kulanisli kyk icin aldim kolaylik sagladi,5,pozitif,0,2025-09-17,7,,train
+UR0308029,TY754862673,siyah noktaların vardı yok artık bunu sevdim bir aydır kullanıyorum kullandıkça ileriki zamanda tekrar yorumumu guncelleyecegim,siyah noktaların vardı yok artık bunu sevdim bir aydır kullanıyorum kullandıkça ileriki zamanda tekrar yorumumu guncelleyecegim,5,pozitif,3,2025-01-15,16,,train
+UR0010599,TY469622266,Duruşu dokusu büyüklüğü falan çok güzel çok beğendim,duruşu dokusu büyüklüğü falan çok güzel çok beğendim,5,pozitif,1,2024-04-23,8,gorunum,train
+UR0472819,TY125042212,Ses kalitesi gayet yerinde bozuk bir tarafı yok hasarlı değil gerçekten harika bu fiyata göre almanızı tavsiye ederim,ses kalitesi gayet yerinde bozuk bir tarafı yok hasarlı değil gerçekten harika bu fiyata göre almanızı tavsiye ederim,5,pozitif,2,2024-05-03,18,kalite|fiyat|kullanim,test
+UR0417307,TY769829437,Severek kullanıyoruz,severek kullanıyoruz,5,pozitif,0,2025-03-01,2,,train
+UR0061167,TY320205386,çok güzell bir cüzdan kullanışlı ve çabuk deforme olmuyor,çok güzell bir cüzdan kullanışlı ve çabuk deforme olmuyor,5,pozitif,0,2024-10-17,9,kullanim,train
+UR0077101,TY365505471,kullanışlı çok amaçlı cepleri var oglum beyendi tş saticiya,kullanışlı çok amaçlı cepleri var oglum beyendi tş saticiya,5,pozitif,0,2024-12-13,9,kullanim,train
+UR0151208,TY646676991,3 yaşındaki Kızım için aldım renkleri görseldeki gibidir gayet güzel çok beğendik.,3 yaşındaki kızım için aldım renkleri görseldeki gibidir gayet güzel çok beğendik,5,pozitif,0,2023-05-19,12,gorunum,train
+UR0517961,TY119607851,çok güzel çok begendim sadece dışardan gelen sesleri engeliyemiyo,çok güzel çok begendim sadece dışardan gelen sesleri engeliyemiyo,4,pozitif,3,2024-02-29,9,kullanim,train
+UR0526787,TY31058642,paketleme çok özenliydi sorunsuz ulaştı elime teşşekür ederim gücü de gayet iyi sorun yok,paketleme çok özenliydi sorunsuz ulaştı elime teşşekür ederim gücü de gayet iyi sorun yok,4,pozitif,0,2025-01-16,14,kargo,train
+UR0345455,TY34117164,kaliteli çok iyi,kaliteli çok iyi,5,pozitif,0,2024-10-05,3,kalite,train
+UR0383181,TY7103578,"tabii ki merik influenceuyla aldım ve benim saçlarım ince telli ancak böyle bi şey yokk. sanki kalıp sabunla yıkamışsınız gibi saçlar kabarıyor, çok gibi gözüküDevamını Oku",tabii ki merik influenceuyla aldım ve benim saçlarım ince telli ancak böyle bi şey yokk sanki kalıp sabunla yıkamışsınız gibi saçlar kabarıyor çok gibi gözüküdevamını oku,5,pozitif,0,2024-09-01,26,beden,train
+UR0228365,TY195996275,Hediye olarak almıştım arkadaşım seve seve kullanıyor,hediye olarak almıştım arkadaşım seve seve kullanıyor,5,pozitif,0,2023-01-10,7,,train
+UR0101161,TY778536514,Fotoğraftaki gibi çok güzeller,fotoğraftaki gibi çok güzeller,5,pozitif,0,2024-11-24,4,gorunum,val
+UR0323434,TY474728905,ilk kez aldım daha kullanmadım yanında gönderilen hediyeler için teşekkür ederim 😍,ilk kez aldım daha kullanmadım yanında gönderilen hediyeler için teşekkür ederim,5,pozitif,0,2025-12-09,11,,train
+UR0239772,TY45312975,harika ve kaliteli hediye olarak aldım çok beğendi,harika ve kaliteli hediye olarak aldım çok beğendi,4,pozitif,0,2023-03-25,8,kalite,train
+UR0009462,TY469622266,"Tek kelimeyle bayıldım,kalitesi duruşu mükemmel iyiki almışım",tek kelimeyle bayıldım kalitesi duruşu mükemmel iyiki almışım,5,pozitif,3,2024-08-12,8,kalite|gorunum,train
+UR0539279,TY233129679,teşekkür ederim huzur sağlık süper 🌹🔥,teşekkür ederim huzur sağlık süper,5,pozitif,2,2023-05-16,5,,train
+UR0319897,TY436164252,tereddütsüz alın harika ürün,tereddütsüz alın harika ürün,5,pozitif,0,2024-03-15,4,,train
+UR0103742,TY705344016,Oldukça güzel kaliteli tavsiye ederim,oldukça güzel kaliteli tavsiye ederim,5,pozitif,0,2025-04-19,5,kalite,train
+UR0265559,TY750015435,Kumaşı kaliteli bir beden büyük tercih edebilirsiniz teşekkürler,kumaşı kaliteli bir beden büyük tercih edebilirsiniz teşekkürler,4,pozitif,0,2025-04-10,8,kalite|beden,train
+UR0208540,TY760501571,Bir beden büyük alınabilir güzel,bir beden büyük alınabilir güzel,5,pozitif,0,2025-12-07,5,beden,train
+UR0174053,TY696118489,Kalitesi şahane ama kesinlikle kendi bedeninizden küçük alın büyük dursun istediğim için kendi bedenimi yani m aldım baya baya büyük oldu kuponla aldığım için iDevamını Oku,kalitesi şahane ama kesinlikle kendi bedeninizden küçük alın büyük dursun istediğim için kendi bedenimi yani m aldım baya baya büyük oldu kuponla aldığım için idevamını oku,5,pozitif,1,2024-09-10,26,kalite|beden,train
+UR0320009,TY436164252,Yumuşacık yapıyor cildi ve beyazlatıyor beğendim,yumuşacık yapıyor cildi ve beyazlatıyor beğendim,5,pozitif,0,2023-11-09,6,,train
+UR0472573,TY344517304,çok güzel çok faydalı,çok güzel çok faydalı,5,pozitif,2,2023-01-06,4,,train
+UR0234648,TY829609674,güzel ama bir beden küçük tercih edilmeli,güzel ama bir beden küçük tercih edilmeli,4,pozitif,0,2025-04-11,7,beden,train
+UR0269054,TY329968057,öncelikle uzun boyu güzel teşekkür ediyorum.. kumaşı bir harika .. aldım denedim beğendim şimdi depo yapıcam.. herşeyiyle harika olan ürünü bulmuşken çok çok alDevamını Oku,öncelikle uzun boyu güzel teşekkür ediyorum kumaşı bir harika aldım denedim beğendim şimdi depo yapıcam herşeyiyle harika olan ürünü bulmuşken çok çok aldevamını oku,5,pozitif,0,2025-03-25,24,kalite,train
+UR0397482,TY138203087,Ürünü indirimden uygun fiyata aldım gözde akma yapmıyor jel gibi duruyor gerçekten çok başarılı,ürünü indirimden uygun fiyata aldım gözde akma yapmıyor jel gibi duruyor gerçekten çok başarılı,5,pozitif,0,2023-04-15,14,fiyat,train
+UR0518644,TY2006477,Kardeşime aldık kalitesi çok güzel,kardeşime aldık kalitesi çok güzel,5,pozitif,0,2023-05-06,5,kalite,train
+UR0404925,TY360454245,ürünü çok beğendim çok işime yarıyor tekrar etmek için bence herkes almalı,ürünü çok beğendim çok işime yarıyor tekrar etmek için bence herkes almalı,5,pozitif,3,2024-09-11,12,,train
+UR0194350,TY109948882,166 boy 83 kg 24 haftalık hamileyim 3 Xl aldım tam oldu ilerki aylarda olmaz kesinlikle ben hastane için aldım doğumdan sonra rahat olur ürünün kumaşı ince bunuDevamını Oku,166 boy 83 kg 24 haftalık hamileyim 3 xl aldım tam oldu ilerki aylarda olmaz kesinlikle ben hastane için aldım doğumdan sonra rahat olur ürünün kumaşı ince bunudevamını oku,3,notr,0,2024-03-09,29,kalite|beden|kullanim,train
+UR0408065,TY104198178,kızım için aldım. matematiği daha çok sevdi,kızım için aldım matematiği daha çok sevdi,5,pozitif,0,2023-03-17,7,,train
+UR0303035,TY126662165,beklediğimden küçük geldi kumaşı güzel ama,beklediğimden küçük geldi kumaşı güzel ama,4,pozitif,0,2024-09-18,6,kalite|beden,train
+UR0235768,TY829609674,Resmen guven veren bi camasir cok guzel,resmen guven veren bi camasir cok guzel,5,pozitif,0,2024-12-28,7,,val
+UR0255420,TY129998832,çok guzell 1.55 boy kilo 53 m beden aldım tam bedeninizi alabilirsiniz,çok guzell 1 55 boy kilo 53 m beden aldım tam bedeninizi alabilirsiniz,5,pozitif,0,2024-01-24,13,beden,test
+UR0091332,TY75346453,Gayet sıkı ve güzel tokalar,gayet sıkı ve güzel tokalar,5,pozitif,1,2023-02-05,5,,val
+UR0350372,TY673823389,çok guzel severek kullanıyorum bu güneş kremini paketlemede iyi,çok guzel severek kullanıyorum bu güneş kremini paketlemede iyi,5,pozitif,0,2023-09-04,9,kargo,train
+UR0004795,TY32647417,kaliteli gercek deri,kaliteli gercek deri,5,pozitif,0,2023-04-16,3,kalite,val
+UR0341040,TY85337,yeniden alacağım Memnun kaldım,yeniden alacağım memnun kaldım,5,pozitif,0,2025-11-20,4,,train
+UR0515602,TY855229295,kötü yorumlar gördüm sürekli alırken tereddüt ettim ama iyi bir kulaklık sorun yok şimdilik,kötü yorumlar gördüm sürekli alırken tereddüt ettim ama iyi bir kulaklık sorun yok şimdilik,5,pozitif,0,2025-11-12,14,,test
+UR0088583,TY97387075,Çok hoşuma gitti gayet güzel,çok hoşuma gitti gayet güzel,5,pozitif,0,2023-01-23,5,,train
+UR0211758,TY358215313,Doğum için aldım gayet güzel 🙏🏼🌸,doğum için aldım gayet güzel,5,pozitif,0,2023-09-28,5,,train
+UR0117739,TY799844700,"güzel urun, PC bölmesi yok, günlük kullanıma uygunm",güzel urun pc bölmesi yok günlük kullanıma uygunm,5,pozitif,0,2024-05-27,8,,val
+UR0291720,TY357929632,com güzel kalıp gibi bir tık esnek çok değil toparlıyor yani bel ölçünüzze göre alırsanız bedende sıkıntı yaşamazsınız ben öyle aldim,com güzel kalıp gibi bir tık esnek çok değil toparlıyor yani bel ölçünüzze göre alırsanız bedende sıkıntı yaşamazsınız ben öyle aldim,5,pozitif,0,2025-04-14,21,beden,train
+UR0371885,TY5973659,Güzel güneş kremi cildi yumuşacık yapıyor beyazlık bırakmıyor,güzel güneş kremi cildi yumuşacık yapıyor beyazlık bırakmıyor,4,pozitif,0,2023-04-17,8,,train
+UR0057550,TY100474337,çok zarif harika,çok zarif harika,5,pozitif,0,2023-04-27,3,,train
+UR0463064,TY326414599,ayraç için teşekkür ederim çok hızlı ve sağlam geldi :)),ayraç için teşekkür ederim çok hızlı ve sağlam geldi,5,pozitif,1,2024-08-22,9,kalite,train
+UR0241996,TY45312975,Çok güzel ve kaliteli tam beden alın ben 1 beden büyük aldım büyük oldu,çok güzel ve kaliteli tam beden alın ben 1 beden büyük aldım büyük oldu,5,pozitif,1,2023-04-13,14,kalite|beden,train
+UR0228949,TY195996275,Ürün çok güzel doğum sonrası için almıştım çok iyi.oldu,ürün çok güzel doğum sonrası için almıştım çok iyi oldu,5,pozitif,0,2023-06-16,10,,train
+UR0462503,TY326414599,Hızlı geldi paketleme güzeldi 🙏,hızlı geldi paketleme güzeldi,5,pozitif,0,2024-01-20,4,kargo,train
+UR0099675,TY472814306,çok severek kullandımm,çok severek kullandımm,5,pozitif,3,2023-05-29,3,,train
+UR0187496,TY368918634,kaliteli toplu alınca çok uyguna geldi,kaliteli toplu alınca çok uyguna geldi,4,pozitif,0,2023-12-23,6,kalite,test
+UR0454199,TY301595641,Muhteşem beğendik,muhteşem beğendik,5,pozitif,1,2025-01-01,2,,train
+UR0523636,TY469611709,Kahveleri çok güzel,kahveleri çok güzel,5,pozitif,1,2025-05-07,3,,train
+UR0257006,TY129998832,Ezgi senden allah razı olsun efsane bayıldım alın aldırın,ezgi senden allah razı olsun efsane bayıldım alın aldırın,5,pozitif,0,2024-09-17,9,,train
+UR0018875,TY98568360,çok kaliteli çok beğendim teşekkür ediyorum,çok kaliteli çok beğendim teşekkür ediyorum,5,pozitif,0,2024-05-21,6,kalite,val
+UR0033226,TY768659314,Kullanışlı,kullanışlı,5,pozitif,1,2024-03-10,1,kullanim,train
+UR0000830,TY119174827,çok şık çok güzel duruyor kesinlikle alınmalı bence 50 TL iken almıştım,çok şık çok güzel duruyor kesinlikle alınmalı bence 50 tl iken almıştım,5,pozitif,0,2023-08-31,12,gorunum,train
+UR0048684,TY74439213,daha sağlamı görmüştüm ama bu da iyi,daha sağlamı görmüştüm ama bu da iyi,4,pozitif,1,2024-03-04,7,kalite,train
+UR0101963,TY739444196,tokalar güzel kaliteli,tokalar güzel kaliteli,5,pozitif,0,2024-08-05,3,kalite,train
+UR0497909,TY311629021,"Sağlam geldi hayalet özelliğide çalışıyor ve ince,güzel",sağlam geldi hayalet özelliğide çalışıyor ve ince güzel,5,pozitif,0,2023-07-12,8,kalite,train
+UR0494225,TY35509789,"cekim gucu cok iyi, tavsiye ederim, ikinciyi yazlik icin siparis ettim",cekim gucu cok iyi tavsiye ederim ikinciyi yazlik icin siparis ettim,5,pozitif,0,2023-07-23,11,,val
+UR0192250,TY109948882,mükemmel tek kelime ile bir beden büyük alın kendi bedeninizden,mükemmel tek kelime ile bir beden büyük alın kendi bedeninizden,5,pozitif,0,2022-12-28,10,beden,train
+UR0186727,TY36506729,158 boy 92 kg üst güzel oldu ama alt pijama çok büyük oldu bana,158 boy 92 kg üst güzel oldu ama alt pijama çok büyük oldu bana,4,pozitif,0,2024-09-24,14,,train
+UR0077436,TY4422282,güvenerek alabilirsiniz işinin ehli bi marka,güvenerek alabilirsiniz işinin ehli bi marka,5,pozitif,0,2023-01-31,6,,train
+UR0007701,TY212139664,Ürunler gayet güzel .Biz begendik .çok memnun kaldik,ürunler gayet güzel biz begendik çok memnun kaldik,5,pozitif,0,2023-02-03,8,,train
+UR0292937,TY127039374,Ben kendime aldım gayet iyi ve de rahat alın bence 👍👍,ben kendime aldım gayet iyi ve de rahat alın bence,5,pozitif,0,2024-05-02,10,kullanim,train
+UR0266594,TY329968057,Muhteşem. Her rengini almak istiyorum. Kendi bedenim tam oldu. Kumaşı esnek cok rahat.,muhteşem her rengini almak istiyorum kendi bedenim tam oldu kumaşı esnek cok rahat,5,pozitif,0,2023-10-16,13,kalite|beden|kullanim,train
+UR0352644,TY776827526,Saçlarımda baya dolgunluk ve doluluk olmaya başladım stoklamayı düşündüğüm bir ürün,saçlarımda baya dolgunluk ve doluluk olmaya başladım stoklamayı düşündüğüm bir ürün,5,pozitif,0,2025-04-29,11,,train
+UR0042493,TY778536574,çok güzeller kaliteli boyları da uzun,çok güzeller kaliteli boyları da uzun,5,pozitif,2,2025-03-05,6,kalite,train
+UR0107993,TY184785181,cok guzel bir kolye hem spor hem sik kombinlere farkli bir hava katiyor fiyatina gore solma vs yapmadi alinir,cok guzel bir kolye hem spor hem sik kombinlere farkli bir hava katiyor fiyatina gore solma vs yapmadi alinir,5,pozitif,1,2023-06-14,19,fiyat,train
+UR0466310,TY326414599,çok faydalı,çok faydalı,5,pozitif,0,2025-03-23,2,,train
+UR0444711,TY329925782,göründüğü gibi ve sağlam geldi,göründüğü gibi ve sağlam geldi,4,pozitif,0,2025-02-16,5,kalite,val
+UR0360099,TY3338529,vazgeçilmez macunumuz.pahali ancak indirimde mutlaka almalısınız.,vazgeçilmez macunumuz pahali ancak indirimde mutlaka almalısınız,5,pozitif,1,2023-02-03,7,fiyat,train
+UR0081057,TY219544595,bu fiyata çok iyi biraz yamuk ama hızlı yürüyünce farkedilmiyor hdksjdkdhd,bu fiyata çok iyi biraz yamuk ama hızlı yürüyünce farkedilmiyor hdksjdkdhd,5,pozitif,0,2024-05-09,11,fiyat,train
+UR0361376,TY41161878,bayılıyorum 1 senedır sureklı alıyorum çok başarılı,bayılıyorum 1 senedır sureklı alıyorum çok başarılı,5,pozitif,2,2025-07-18,7,,train
+UR0391016,TY782968068,kizima aldim severek kullaniyor,kizima aldim severek kullaniyor,4,pozitif,0,2024-12-28,4,,test
+UR0474881,TY125042212,çok iyi ve kaliteli... çok teşekkürler ❤️❤️..,çok iyi ve kaliteli çok teşekkürler,5,pozitif,2,2024-01-02,6,kalite,train
+UR0151411,TY741425668,Çok kullanışlı bebeğin tüm ihtiyaçlarını topladı kalitesi de çok güzel,çok kullanışlı bebeğin tüm ihtiyaçlarını topladı kalitesi de çok güzel,5,pozitif,0,2024-05-07,10,kalite|kullanim,train
+UR0197036,TY363712968,Çoook tatlı bir kazak. Sıcacık tutuyor. Üzerimde gören erkek arkadaşlarım bunun erkek versiyonu yok mu diye soruyor:) alın aldırın,çoook tatlı bir kazak sıcacık tutuyor üzerimde gören erkek arkadaşlarım bunun erkek versiyonu yok mu diye soruyor alın aldırın,5,pozitif,0,2023-01-12,19,,train
+UR0036453,TY361278224,çok zarif ve çok şık,çok zarif ve çok şık,5,pozitif,0,2023-01-06,5,gorunum,train
+UR0023857,TY640147388,Çok kullanışlılar. Gür saçlara sahibim gayet iyi tutuyor.,çok kullanışlılar gür saçlara sahibim gayet iyi tutuyor,5,pozitif,0,2024-01-04,8,kullanim,train
+UR0333018,TY6427232,Ürün şahane 2 adet aldım Işkın Moğol Alçının sayesinde indirimini gördüm çok mutlu oldum bu üründen sonra fondüten kullanmıyorum kokusu ayrı güzel,ürün şahane 2 adet aldım ışkın moğol alçının sayesinde indirimini gördüm çok mutlu oldum bu üründen sonra fondüten kullanmıyorum kokusu ayrı güzel,5,pozitif,0,2023-09-07,22,fiyat|kullanim,val
+UR0113938,TY320930611,Çok beğendim siyah rengini de aldım 😍😍,çok beğendim siyah rengini de aldım,5,pozitif,0,2025-03-15,6,,train
+UR0155792,TY741425668,Güzel bir keçesi var kullanışlı beğendim,güzel bir keçesi var kullanışlı beğendim,5,pozitif,1,2024-12-23,6,kullanim,train
+UR0282023,TY444174053,Güzel alınır fiyat uygun,güzel alınır fiyat uygun,5,pozitif,0,2024-12-28,4,fiyat,train
+UR0243048,TY746556084,baseni olan kişiler daha güzel dursun istiyorsa 1 beden büyük almalılar güzel ürün,baseni olan kişiler daha güzel dursun istiyorsa 1 beden büyük almalılar güzel ürün,4,pozitif,0,2025-03-20,13,beden,train
+UR0518058,TY119607851,çok güzel kulaklıklar kızım çok beğendi ışıklı olması ses kalitesi çok güzel herkeze tavsiye ederim tam bir ürün performans i ürün fiyatına göre çok kaliteli,çok güzel kulaklıklar kızım çok beğendi ışıklı olması ses kalitesi çok güzel herkeze tavsiye ederim tam bir ürün performans i ürün fiyatına göre çok kaliteli,5,pozitif,0,2023-02-12,25,kalite|fiyat|kullanim,train
+UR0417607,TY769829437,çok güzeller ama çocuğum başka marka olanı daha çok sevdi,çok güzeller ama çocuğum başka marka olanı daha çok sevdi,5,pozitif,0,2025-01-27,10,,test
+UR0114196,TY838408519,iyi çok güzel,iyi çok güzel,5,pozitif,1,2025-08-19,3,,train
+UR0380685,TY69364859,bayıldım .tavsiye ederim,bayıldım tavsiye ederim,5,pozitif,0,2025-11-28,3,,train
+UR0547088,TY645239243,çok güvenli,çok güvenli,5,pozitif,0,2023-03-06,2,,train
+UR0237421,TY113891767,Siyah ve beyaz ikiside kurtarıcı,siyah ve beyaz ikiside kurtarıcı,5,pozitif,1,2023-09-07,5,,train
+UR0366182,TY208525561,İki haftadır kullanıyorum regl dönemimde bile çıkan sivilcelerimi söndürdü cildim parlıyor teşekkür ederim bu markaya iyi ki tercih etmişim,iki haftadır kullanıyorum regl dönemimde bile çıkan sivilcelerimi söndürdü cildim parlıyor teşekkür ederim bu markaya iyi ki tercih etmişim,5,pozitif,0,2023-12-26,19,,train
+UR0050475,TY673488410,çok güzeller her rengini aldım,çok güzeller her rengini aldım,5,pozitif,0,2024-11-28,5,,train
+UR0310847,TY44292035,paketleme cok güzel,paketleme cok güzel,5,pozitif,0,2023-05-12,3,kargo,train
+UR0485347,TY199537756,Başarılı tam kapladı. 2m lik orj kablo kullanıyorum bu kablo biraz kalın memnunum,başarılı tam kapladı 2m lik orj kablo kullanıyorum bu kablo biraz kalın memnunum,5,pozitif,0,2023-01-02,13,,test
+UR0458347,TY313076394,çok güzel çocuklar çok sevdi,çok güzel çocuklar çok sevdi,5,pozitif,0,2024-11-22,5,,train
+UR0100536,TY778536514,İkisi de çok güzel kaliteli ve çok şık duruyor,ikisi de çok güzel kaliteli ve çok şık duruyor,5,pozitif,3,2024-10-01,9,kalite|gorunum,train
+UR0157236,TY755959339,kaliteli güzel çoraplar beğendik,kaliteli güzel çoraplar beğendik,5,pozitif,0,2024-02-21,4,kalite,train
+UR0047188,TY836317872,ürün çok güzel kargo da hızlıydı,ürün çok güzel kargo da hızlıydı,5,pozitif,0,2025-06-30,6,kargo,train
+UR0252806,TY302734251,Ürün bugün geldiği için değiştireceğim bir 160-60 M beden tavsiye edilir,ürün bugün geldiği için değiştireceğim bir 160 60 m beden tavsiye edilir,5,pozitif,1,2024-07-31,12,beden,train
+UR0134062,TY170700152,Eşime aldım. Çok beyendi. Kaliteli. Az yer tutuyor,eşime aldım çok beyendi kaliteli az yer tutuyor,5,pozitif,1,2023-08-25,8,kalite,train
+UR0321763,TY711058,Çok güzell yumuşacık yapıyor yüzü,çok güzell yumuşacık yapıyor yüzü,5,pozitif,1,2025-03-28,5,,val
+UR0311738,TY146981093,çok iyi cokk bebeğim oldu resmen teşekkürler.3 4 kutu bitirdim cilt bakiminda en gözle görülür anında fark yaratan tek ürün bence 😂indirime girdikçe stok yDevamını Oku,çok iyi cokk bebeğim oldu resmen teşekkürler 3 4 kutu bitirdim cilt bakiminda en gözle görülür anında fark yaratan tek ürün bence indirime girdikçe stok ydevamını oku,5,pozitif,0,2025-09-13,27,fiyat|kullanim,train
+UR0157422,TY755959339,erkek kardeşime aldım daha önce de almıştım beğenerek kullanıyoruz,erkek kardeşime aldım daha önce de almıştım beğenerek kullanıyoruz,4,pozitif,1,2025-04-18,9,,test
+UR0412505,TY445943018,Çok başarılı bir seri bütün yaşlarını aldık,çok başarılı bir seri bütün yaşlarını aldık,5,pozitif,1,2024-11-28,7,,train
+UR0498671,TY311629021,Hep bu satıcıdan alıyorum memnunum,hep bu satıcıdan alıyorum memnunum,5,pozitif,1,2024-12-29,5,satici,train
+UR0368727,TY208525561,Alin aldirin harika,alin aldirin harika,5,pozitif,0,2024-10-23,3,,val
+UR0070346,TY457048633,çok güzel orta boy,çok güzel orta boy,5,pozitif,1,2023-01-14,4,,train
+UR0139474,TY701466675,inanılmaz hoş duran bir kolye,inanılmaz hoş duran bir kolye,5,pozitif,0,2024-04-16,5,,train
+UR0014557,TY792930069,aşırı kaliteli be,aşırı kaliteli be,5,pozitif,1,2025-02-09,3,kalite,train
+UR0259313,TY750123244,cok guzel 1 beden buyuk alin,cok guzel 1 beden buyuk alin,5,pozitif,0,2024-09-08,6,beden,train
+UR0522289,TY469611709,Anneme hedıye aldık cok guzel kahve yapıyor,anneme hedıye aldık cok guzel kahve yapıyor,5,pozitif,0,2025-08-26,7,,train
+UR0530560,TY96121599,Güçlü bir kurutma makinesi güzel,güçlü bir kurutma makinesi güzel,5,pozitif,0,2024-11-13,5,,train
+UR0340265,TY788015692,Dün sipariş verdim bugün elime ulaştı kargo çok hızlı ve sorunsuz geldi ürünü zaten çok seviyorum daha yeni kullanmaya başlamama rağmen fark belli oluyo indirimDevamını Oku,dün sipariş verdim bugün elime ulaştı kargo çok hızlı ve sorunsuz geldi ürünü zaten çok seviyorum daha yeni kullanmaya başlamama rağmen fark belli oluyo indirimdevamını oku,5,pozitif,0,2024-08-29,26,kargo|fiyat,val
+UR0025590,TY346878869,"Çok iyi çanta, tatilde kızımın eşyalarını koymak için aldım, içine atlet, bez, mayo, havlu, krem sığar , diğer plaj çantasında oyuncaklar 🥰",çok iyi çanta tatilde kızımın eşyalarını koymak için aldım içine atlet bez mayo havlu krem sığar diğer plaj çantasında oyuncaklar,5,pozitif,0,2024-07-20,20,,train
+UR0050359,TY673488410,Çok güzeller ve gerçekten sağlamlar,çok güzeller ve gerçekten sağlamlar,5,pozitif,0,2023-09-30,5,kalite,train
+UR0212740,TY358215313,duruşu çok tatlı figürlü güzel,duruşu çok tatlı figürlü güzel,5,pozitif,0,2023-11-27,5,gorunum,train
+UR0001930,TY286232110,beklediğimden iyi geldi Hediyeniz için de çok teşekkür ederim Çok kaliteli,beklediğimden iyi geldi hediyeniz için de çok teşekkür ederim çok kaliteli,5,pozitif,1,2025-06-02,11,kalite,train
+UR0408033,TY104198178,kızım için aldım çok kaliteli ve sağlam kargo hizliydi .Paketleme de güzeldi,kızım için aldım çok kaliteli ve sağlam kargo hizliydi paketleme de güzeldi,5,pozitif,0,2024-02-27,12,kargo|kalite,train
+UR0007715,TY212139664,ürün güzel ve kaliteli büyüklüğü ideal fiyatına göre muhteşem,ürün güzel ve kaliteli büyüklüğü ideal fiyatına göre muhteşem,4,pozitif,1,2023-03-25,9,kalite|fiyat,train
+UR0178126,TY697383275,Çok güzel yumuşacık bayıldım 🥰,çok güzel yumuşacık bayıldım,5,pozitif,1,2023-11-15,4,,train
+UR0509943,TY54850718,"Anneler günü hediyesi olarak 2 tane aldık, çok güzel ve sapasağlam geldi 👍🏻",anneler günü hediyesi olarak 2 tane aldık çok güzel ve sapasağlam geldi,5,pozitif,1,2025-07-29,12,,train
+UR0131792,TY234159458,gayet güzel kullanışlı ve boyutu ideal,gayet güzel kullanışlı ve boyutu ideal,5,pozitif,1,2024-09-29,6,kullanim,train
+UR0543168,TY233129679,"Ürün gayet güzel ve kullanışlı, küçük ve kulağa tam yerleşiyor. Ben çok beğendim ve tavsiye derim",ürün gayet güzel ve kullanışlı küçük ve kulağa tam yerleşiyor ben çok beğendim ve tavsiye derim,5,pozitif,2,2024-01-29,16,kullanim,train
+UR0162109,TY339026710,Kaliteli resimdeki gibi,kaliteli resimdeki gibi,4,pozitif,0,2023-02-07,3,kalite,train
+UR0355940,TY132481,Devamlı kullandığım cilt kremim,devamlı kullandığım cilt kremim,5,pozitif,0,2025-12-07,4,kullanim,val
+UR0202639,TY193934145,170 boy 75 kilo m beden aldım tam oldu biraz hışırtı var evet ama oda normal,170 boy 75 kilo m beden aldım tam oldu biraz hışırtı var evet ama oda normal,5,pozitif,0,2023-03-07,16,beden,train
+UR0320690,TY472903893,ben çok beğendim ilk üç kullanımdan sonra fark ediyor,ben çok beğendim ilk üç kullanımdan sonra fark ediyor,5,pozitif,1,2025-05-24,9,,train
+UR0295389,TY464044192,BA-YIL-DIM 1.68 boy 62 kg 30 beden aldım çok iyi oldu alın aldırın,ba yıl dım 1 68 boy 62 kg 30 beden aldım çok iyi oldu alın aldırın,5,pozitif,0,2023-04-12,16,beden,train
+UR0217944,TY647936461,Kalitesi güzel ve öok sevimliler,kalitesi güzel ve öok sevimliler,5,pozitif,0,2024-05-12,5,kalite,train
+UR0110324,TY91634568,Hastane çantası için aldın . Bebeğimin eşyalarını kendi makyaj malzemeleri ve diğer ürünler için kullandım. Büyüklü küçüklü güzel ürün,hastane çantası için aldın bebeğimin eşyalarını kendi makyaj malzemeleri ve diğer ürünler için kullandım büyüklü küçüklü güzel ürün,4,pozitif,0,2024-07-13,18,kalite,train
+UR0110897,TY444770884,Çok güzel senelerdir kullanıyorum ve ayrıca çok şık.,çok güzel senelerdir kullanıyorum ve ayrıca çok şık,5,pozitif,0,2024-08-30,8,gorunum,train
+UR0042874,TY206628666,cok guzel alin aldirin,cok guzel alin aldirin,5,pozitif,0,2024-12-07,4,,train
+UR0446589,TY586003711,ürün özenle paketlenmisti içeri çok güzel oğlum çok begendi,ürün özenle paketlenmisti içeri çok güzel oğlum çok begendi,5,pozitif,2,2024-07-10,9,kargo,train
+UR0019314,TY333530807,Paketleme güzeldi,paketleme güzeldi,4,pozitif,1,2023-04-23,2,kargo,test
