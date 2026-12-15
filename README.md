@@ -6,18 +6,21 @@ Bu depoda şu an projenin **veri seti** kısmı bulunuyor. Model eğitimi ve ara
 
 ## Veri setinin özeti
 
-| | Mekanlar | Ürünler |
-|---|---|---|
-| Kaynak | Google Maps yorumları (Türkiye, ağırlıklı İstanbul) | Trendyol ürün yorumları |
-| Öğe sayısı | 5.611 mekan (şubeler ayrı) | 476 ürün |
-| Temiz yorum sayısı | 730.820 | 550.404 |
-| Kategori | Restoran, Kafe & Tatlı, Market, Eczane, Sağlık, Diğer | Aksesuar, Giyim, Kozmetik & Kişisel Bakım, Elektronik, Kitap |
-| Ek bilgi | Yemek / servis / atmosfer alt puanları, kişi başı harcama, öğün, servis türü | Marka, satıcı, satıcı puanı, yorumdaki fotoğraf sayısı |
-| Medyan yorum uzunluğu | 14 kelime | 7 kelime |
+Veri seti üç parçadan oluşuyor:
 
-Toplamda **1.281.224** etiketli Türkçe yorum var.
+| | Türkiye geneli mekanlar | İstanbul mekanları | Ürünler |
+|---|---|---|---|
+| Kaynak | Google Maps (15M veri seti) | Google Maps (838k veri seti) | Trendyol |
+| Kapsam | **81 il**, 240.359 mekan | İstanbul, 5.611 mekan | 476 ürün, 5 kategori |
+| Depodaki yorum | 2.447.936 (dengeli alt küme) | 730.820 | 550.404 |
+| Tam temiz yorum | 13.093.261 (yerelde üretilir) | 730.820 | 550.404 |
+| Öne çıkan bilgiler | Konum (enlem/boylam, il, ilçe), 13 mekan grubu, kesin tarih | Yemek / servis / atmosfer alt puanları, kişi başı harcama | Marka, satıcı, satıcı puanı |
+| Yorum tarihleri | 2010 - Mart 2026 | 2011 - Temmuz 2025 | Aralık 2022 - Aralık 2025 |
+| Kısa ad (`domain`) | `mekan_tr` | `mekan` | `urun` |
 
-### Etiket dağılımı
+Duygu analizi için varsayılan eğitim verisi `mekan_tr` + `urun`, toplam **2.625.314** tekil yorum.
+
+### Etiketler
 
 Etiketler kullanıcının verdiği yıldız puanından türetildi:
 
@@ -27,37 +30,79 @@ Etiketler kullanıcının verdiği yıldız puanından türetildi:
 | 3 | `notr` |
 | 4-5 | `pozitif` |
 
-| Etiket | Mekan | Ürün | Toplam |
+| Etiket | Türkiye mekan (alt küme) | İstanbul mekan | Ürün |
 |---|---|---|---|
-| pozitif | 561.108 | 527.293 | 1.088.401 |
-| negatif | 126.262 | 9.382 | 135.644 |
-| notr | 43.450 | 13.729 | 57.179 |
+| pozitif | 1.693.514 (%69) | 561.108 (%77) | 527.293 (%96) |
+| negatif | 556.513 (%23) | 126.262 (%17) | 9.382 (%2) |
+| notr | 197.909 (%8) | 43.450 (%6) | 13.729 (%2) |
 
-Veri belirgin şekilde dengesiz (yaklaşık %85 pozitif). Model eğitilirken `class_weight`, alt örnekleme (undersampling) ya da makro F1 gibi dengesizliğe duyarlı metrikler kullanılmalı. Sadece doğruluk (accuracy) bakmak yanıltıcı olur.
+Ham veride yorumların yaklaşık %79'u pozitif. Türkiye alt kümesinde her mekandan en fazla 20 yorum alındı. Bunların en fazla 8'i negatif, 4'ü nötr, gerisi pozitif seçildi. Bu sayede alt küme ham veriye göre daha dengeli. Yine de veri dengesiz olduğu için model eğitilirken `class_weight` kullanılmalı ve sonuçlar makro F1 ile değerlendirilmeli. Sadece doğruluğa (accuracy) bakmak yanıltıcı olur.
+
+## Mekanlar nerede?
+
+### İllere göre mekan sayısı (Türkiye geneli, 81 il)
+
+İstanbul 33.307 · İzmir 15.060 · Ankara 11.238 · Antalya 11.182 · Bursa 7.592 · Muğla 7.542 · Konya 7.330 · Kayseri 5.615 · Balıkesir 5.229 · Kocaeli 5.195 · Mersin 5.092 · Manisa 4.762 · Tekirdağ 4.565 · Adana 4.024 · Sakarya 3.820 · Denizli 3.818 · Aydın 3.757 · Samsun 3.628 · Hatay 3.617 · Trabzon 3.334 · Çanakkale 3.216 · Gaziantep 3.202 · Şanlıurfa 3.149 · Afyonkarahisar 2.926 · Diyarbakır 2.840 · Edirne 2.833 · Ordu 2.815 · Eskişehir 2.500 · Kahramanmaraş 2.415 · Erzurum 2.194 · Kastamonu 2.102 · Kütahya 2.076 · Sivas 2.068 · Zonguldak 2.066 · Tokat 2.061 · Bolu 2.018 · Yozgat 1.982 · Çorum 1.954 · Mardin 1.921 · Isparta 1.833 · Van 1.744 · Rize 1.719 · Kırklareli 1.708 · Malatya 1.693 · Giresun 1.625 · Nevşehir 1.613 · Elazığ 1.575 · Aksaray 1.544 · Düzce 1.497 · Uşak 1.434 · Adıyaman 1.392 · Burdur 1.385 · Karabük 1.215 · Niğde 1.206 · Bartın 1.195 · Osmaniye 1.145 · Şırnak 1.054 · Amasya 1.037 · Kırşehir 1.036 · Batman 1.035 · Kars 980 · Bitlis 950 · Kırıkkale 937 · Yalova 918 · Bilecik 914 · Sinop 859 · Artvin 829 · Karaman 823 · Ağrı 782 · Erzincan 758 · Bingöl 750 · Muş 723 · Çankırı 692 · Gümüşhane 630 · Hakkâri 581 · Siirt 516 · Kilis 482 · Tunceli 428 · Iğdır 392 · Bayburt 359 · Ardahan 326
+
+### Mekan grupları (Türkiye geneli)
+
+| Grup | Mekan | Tam veride yorum | Örnek türler |
+|---|---|---|---|
+| Market & Alışveriş | 42.069 | 1.807.629 | Market, bakkal, AVM, kasap, giyim/elektronik mağazası, kitapçı |
+| Otomotiv & Ulaşım | 41.031 | 1.135.661 | Benzinlik, oto servis, araba yıkama, taksi/otobüs durağı, otopark |
+| Restoran | 40.711 | 4.888.488 | Restoran, kebapçı, balıkçı, dönerci, fast food, pizza, bar |
+| Kamu & Hizmet | 39.730 | 674.788 | Noter, postane, banka, belediye, sigorta, avukat, emlakçı, terzi |
+| Kafe & Tatlı | 14.400 | 1.065.739 | Kafe, kahveci, pastane, fırın, çay bahçesi |
+| Güzellik & Bakım | 12.520 | 558.812 | Kuaför, berber, güzellik salonu |
+| Sağlık | 11.820 | 788.908 | Hastane, diş hekimi, klinik, fizik tedavi, laboratuvar |
+| Eczane | 9.819 | 86.594 | Eczane |
+| Eğitim | 9.045 | 218.821 | Anaokulu, kreş, kütüphane, üniversite, kurs |
+| Kültür & Eğlence | 8.019 | 1.256.670 | Park, müze, cami, tarihi yer, spor salonu |
+| Veteriner & Evcil Hayvan | 4.624 | 279.426 | Veteriner, pet shop, hayvan barınağı |
+| Konaklama | 1.212 | 35.848 | Otel, hostel |
+| Diğer | 5.359 | 295.877 | Site, iş merkezi, kategorisi belirtilmemiş yerler |
+
+### Ürün kategorileri
+
+| Kategori | Ürün | Yorum | İçerik |
+|---|---|---|---|
+| Aksesuar | 99 | 156.335 | Çanta, cüzdan, toka |
+| Giyim | 97 | 148.349 | Pantolon, body, korse, jean |
+| Kozmetik & Kişisel Bakım | 89 | 94.353 | Güneş kremi, şampuan, parfüm, makyaj |
+| Elektronik | 93 | 81.197 | Kulaklık, epilatör, saç düzleştirici, baskül |
+| Kitap | 98 | 70.170 | Çocuk etkinlik kitapları, sınav hazırlık kitapları |
 
 ## Klasör yapısı
 
 ```
 TrueRate/
 ├── data/
-│   ├── processed/              # temizlenmiş, kullanıma hazır veri
-│   │   ├── places.csv
+│   ├── processed/
+│   │   ├── tr_places.csv               # Türkiye geneli mekan kataloğu (81 il)
+│   │   ├── tr_place_reviews/           # Türkiye geneli yorumlar, dengeli alt küme (5 parça)
+│   │   ├── places.csv                  # İstanbul mekanları (alt puanlı)
 │   │   ├── place_reviews.parquet
 │   │   ├── products.csv
 │   │   ├── product_reviews.parquet
-│   │   └── stats.json          # temizleme adımlarının sayıları ve dağılımlar
-│   ├── sample/                 # GitHub'da göz atmak için 500'er satırlık örnekler
-│   └── raw/                    # ham veri (depoya eklenmez, script ile indirilir)
+│   │   └── stats.json
+│   ├── geo/                            # il ve ilçe sınırları (konumdan il/ilçe bulmak için)
+│   ├── sample/                         # GitHub'da göz atmak için 500'er satırlık örnekler
+│   ├── raw/                            # ham veri (depoya eklenmez)
+│   ├── interim/                        # ara çıktılar (depoya eklenmez)
+│   └── full/                           # 13 milyonluk tam veri (depoya eklenmez)
 ├── scripts/
-│   ├── download_data.py        # ham veriyi indirir
-│   └── build_dataset.py        # temizler ve processed/ klasörünü üretir
-├── truerate_data/              # temizleme, etiketleme ve yükleme fonksiyonları
+│   ├── download_data.py
+│   ├── build_dataset.py                # İstanbul mekanları + ürünler
+│   ├── build_gmaps15m_stage1.py        # 15M dosyasını parça parça temizler
+│   ├── build_gmaps15m_stage2.py        # tekilleştirme, kimlik, konum, ayrım, mekan tablosu
+│   └── build_gmaps15m_subset.py        # depoya konan dengeli alt küme
+├── truerate_data/                      # temizleme, etiketleme, konum ve yükleme fonksiyonları
 └── requirements.txt
 ```
 
 ## Hızlı başlangıç
 
-Hazır veriyi kullanmak için sadece depoyu klonlamak yeterli:
+Hazır veriyi kullanmak için depoyu klonlamak yeterli (~350 MB):
 
 ```bash
 git clone https://github.com/betulaydurmuss/TrueRate.git
@@ -66,136 +111,166 @@ pip install -r requirements.txt
 ```
 
 ```python
-from truerate_data.load import load_sentiment, load_places, load_place_reviews
+from truerate_data.load import load_sentiment, load_tr_places, load_tr_place_reviews
 
-# duygu analizi için iki alan birlikte
+# duygu analizi: Türkiye mekanları + ürünler
 train = load_sentiment(split="train")
 val = load_sentiment(split="val")
 test = load_sentiment(split="test")
 
-# sadece mekan yorumları
-mekan_train = load_sentiment(split="train", domain="mekan")
+# kaynak seçimi: "mekan_tr", "mekan" (İstanbul), "urun"
+sadece_urun = load_sentiment(split="train", sources=("urun",))
+hepsi = load_sentiment(split="train", sources=("mekan_tr", "mekan", "urun"))
 
-# öneri sistemi için öğe tabloları
-places = load_places()
-reviews = load_place_reviews()
+# öneri sistemi için mekan kataloğu
+places = load_tr_places()
+ankara_kafeler = places[(places.city == "Ankara") & (places.category_group == "Kafe & Tatlı")]
 ```
 
-Veriyi sıfırdan üretmek isterseniz:
+`load_sentiment` aynı metni birden fazla kaynaktan alırsa tek kopyasını tutar (`dedupe=True`).
+
+### Veriyi sıfırdan üretmek
 
 ```bash
-python scripts/download_data.py   # ~430 MB ham veri indirir
-python scripts/build_dataset.py   # data/processed/ klasörünü yeniden oluşturur
+# İstanbul mekanları + ürünler (~430 MB indirme, ~16 dk)
+python scripts/download_data.py
+python scripts/build_dataset.py
+
+# Türkiye geneli mekanlar (7,3 GB indirme, ~25 dk, en az 8 GB RAM önerilir)
+python scripts/download_data.py --tr
+python scripts/build_gmaps15m_stage1.py
+python scripts/build_gmaps15m_stage2.py
+python scripts/build_gmaps15m_subset.py
 ```
 
-Aynı ham veriyle her çalıştırmada aynı sonuç çıkar (`random_state = 42`).
+İkinci aşamadan sonra 13 milyon yorumun tamamı `data/full/tr_place_reviews/` klasörüne yazılır ve `load_tr_place_reviews(full=True)` ile okunabilir. Aynı ham veriyle her çalıştırmada aynı sonuç çıkar (`random_state = 42`).
 
 ## Tablolar ve kolonlar
 
-### `places.csv` (mekan tablosu)
+### `tr_places.csv` (Türkiye geneli mekan kataloğu)
 
 | Kolon | Açıklama |
 |---|---|
-| `place_id` | Mekan kimliği (`PL00001` ...). Aynı zincirin farklı şubeleri ayrı kimlik alır. |
-| `name` | Mekan adı |
-| `category` | Google Maps kategorisi (ör. `Kafe, Kahvaltı restoranı`) |
-| `category_group` | Sadeleştirilmiş grup: Restoran, Kafe & Tatlı, Market, Eczane, Sağlık, Diğer |
-| `category_types` | Google'ın İngilizce tür listesi |
-| `district`, `city` | Mekan adından çıkarılabildiyse ilçe ve şehir (713 mekanda dolu) |
-| `google_rating`, `google_review_count` | Google Maps'teki genel puan ve toplam yorum sayısı |
-| `n_reviews` | Bu veri setinde temizlik sonrası kalan yorum sayısı |
-| `avg_rating` | Veri setindeki yorumların ortalama puanı |
-| `positive_ratio`, `negative_ratio` | Pozitif ve negatif yorum oranı |
-| `avg_food`, `avg_service`, `avg_atmosphere` | Yemek / servis / atmosfer alt puan ortalamaları (restoran ve kafelerde) |
-| `typical_spend` | En sık belirtilen kişi başı harcama aralığı |
+| `place_id` | Mekan kimliği (`GP000001` ...) |
+| `name`, `category` | Mekan adı ve Google Maps kategorisi |
+| `category_group` | 13 gruptan biri (yukarıdaki tablo) |
+| `city`, `district` | İl ve ilçe |
+| `lat`, `lng` | Yaklaşık konum (birkaç yüz metre hassasiyetle) |
+| `n_reviews` | Tam veride temiz yorum sayısı |
+| `avg_rating`, `positive_ratio`, `negative_ratio` | Tüm yorumlardan hesaplanan puan ve oranlar |
+| `avg_food`, `avg_service`, `avg_atmosphere` | Alt puan ortalamaları (verildiyse) |
+| `first_review`, `last_review` | İlk ve son yorum tarihi |
+| `source_place_id` | Google'ın mekan kimliği |
 
-### `place_reviews.parquet` (mekan yorumları)
+Mekan istatistikleri alt kümeden değil, **13 milyonluk tam veriden** hesaplandı. Yani `avg_rating` ve `positive_ratio` her mekanın gerçek ortalamasıdır.
+
+### `tr_place_reviews/part-*.parquet` (Türkiye geneli yorumlar)
 
 | Kolon | Açıklama |
 |---|---|
-| `review_id` | Yorum kimliği (`PR0000001` ...) |
-| `place_id` | `places.csv` ile bağlantı |
+| `review_id` | Yorum kimliği (`GR00000001` ...) |
+| `place_id` | `tr_places.csv` ile bağlantı |
 | `text` | Hafif temizlenmiş metin: büyük/küçük harf, noktalama ve emojiler korunur. BERT tabanlı modeller için. |
-| `text_clean` | Küçük harfe çevrilmiş (Türkçe kurallarıyla, `I → ı`, `İ → i`), noktalama ve emojileri atılmış metin. TF-IDF, Naive Bayes, SVM, LSTM gibi modeller için. |
-| `rating` | Kullanıcı puanı (1-5) |
-| `label` | `negatif` / `notr` / `pozitif` |
-| `food_rating`, `service_rating`, `atmosphere_rating` | Yorumcu verdiyse alt puanlar (1-5) |
-| `service_type`, `meal_type`, `spend_per_person` | İçeride servis / paket, öğün türü, kişi başı harcama |
-| `review_date_raw` | Google'daki göreli tarih (ör. `2 yıl önce`) |
-| `review_month` | Verinin toplandığı tarihe (24.07.2025) göre hesaplanan yaklaşık yıl-ay |
-| `edited` | Yorum sonradan düzenlenmiş mi |
+| `text_clean` | Türkçe kurallarıyla (`I → ı`, `İ → i`) küçük harfe çevrilmiş, noktalaması atılmış metin. TF-IDF, Naive Bayes, SVM, LSTM gibi modeller için. |
+| `rating`, `label` | Puan (1-5) ve etiket |
+| `food_rating`, `service_rating`, `atmosphere_rating` | Yorumcu verdiyse alt puanlar |
+| `service_type`, `meal_type`, `spend_per_person` | İçeride servis / paket, öğün, kişi başı harcama |
+| `review_date` | Yorum tarihi (YYYY-AA-GG) |
+| `local_guide` | Yorumcu "Yerel Rehber" mi |
+| `reviewer_review_count` | Yorumcunun toplam yorum sayısı (güvenilirlik ağırlığı için kullanılabilir) |
 | `n_words` | Kelime sayısı |
 | `aspects` | Yorumda geçen konular, `\|` ile ayrılmış: `lezzet`, `servis`, `fiyat`, `ortam`, `temizlik`, `bekleme`, `doktor` |
 | `split` | `train` / `val` / `test` |
 
-### `products.csv` (ürün tablosu)
+### `places.csv` ve `place_reviews.parquet` (İstanbul mekanları)
 
-| Kolon | Açıklama |
-|---|---|
-| `product_id` | Ürün kimliği (`TY` + Trendyol ürün numarası) |
-| `name` | Ürün bağlantısından çıkarılan ad (Türkçe karakterler bağlantıda olmadığı için ASCII) |
-| `brand` | Marka |
-| `category` | Aksesuar, Giyim, Kozmetik & Kişisel Bakım, Elektronik, Kitap |
-| `seller`, `seller_rate` | Satıcı ve satıcı puanı (10 üzerinden) |
-| `url` | Ürün sayfası |
-| `n_reviews`, `avg_rating`, `positive_ratio`, `negative_ratio` | Yorum istatistikleri |
-| `first_review`, `last_review` | İlk ve son yorum tarihi |
+Türkiye tablosuyla aynı yapıda. Farkları şunlar:
 
-### `product_reviews.parquet` (ürün yorumları)
+- Kimlikler `PL00001` ve `PR0000001` biçiminde.
+- Konum kolonu yok. `district` sadece mekan adında ilçe ya da semt geçiyorsa dolu.
+- Ek kolonlar: `google_rating` ve `google_review_count` (Google'daki genel puan), `typical_spend` (en sık belirtilen kişi başı harcama), `review_date_raw` (göreli tarih, ör. `2 yıl önce`), `review_month` (bu tarihten hesaplanan yaklaşık yıl-ay), `edited` (yorum düzenlenmiş mi).
+- Alt puan oranı çok daha yüksek: yorumların yaklaşık %40'ında yemek / servis / atmosfer puanı var. Türkiye verisinde bu oran %6. Restoran ve kafe önerilerinde konu bazlı puanlama için bu tablo daha zengin.
 
-`review_id` (`UR0000001` ...), `product_id`, `text`, `text_clean`, `rating`, `label`, `image_count`, `review_date` (YYYY-AA-GG), `n_words`, `aspects` (`kargo`, `kalite`, `fiyat`, `beden`, `gorunum`, `satici`, `kullanim`), `split`.
+### `products.csv` ve `product_reviews.parquet` (ürünler)
+
+`product_id` (`TY` + Trendyol ürün no), `name` (bağlantıdan üretilen ad, Türkçe karakter içermez), `brand`, `category`, `seller`, `seller_rate`, `url`, `n_reviews`, `avg_rating`, `positive_ratio`, `negative_ratio`, `first_review`, `last_review`.
+
+Yorum tablosu: `review_id` (`UR0000001` ...), `product_id`, `text`, `text_clean`, `rating`, `label`, `image_count`, `review_date`, `n_words`, `aspects` (`kargo`, `kalite`, `fiyat`, `beden`, `gorunum`, `satici`, `kullanim`), `split`.
 
 ## Temizleme adımları
 
 1. Unicode NFC normalizasyonu, fazla boşlukların ve satır sonlarının tek boşluğa indirilmesi.
 2. Kişisel veri maskeleme: bağlantılar `<URL>`, e-posta adresleri `<EMAIL>`, telefon numaraları `<TEL>` ile değiştirildi.
 3. Üçten fazla tekrar eden karakterler ikiye indirildi (`çoooook → çook`).
-4. Harf içermeyen yorumlar (sadece emoji, sayı ya da boş) çıkarıldı.
+4. Harf içermeyen yorumlar (sadece emoji, sayı ya da boş) ve puanı olup metni olmayan yorumlar çıkarıldı.
 5. Temiz hali 3 karakterden kısa olan yorumlar çıkarıldı.
-6. Türkçe olmayan yorumlar çıkarıldı. Türkçe karakter içermeyen ve İngilizce bağlaç/kelime oranı yüksek olan yorumlar İngilizce kabul edildi. Mekanlarda bu sayı yüksek çünkü turistik bölgelerde çok sayıda İngilizce yorum var.
-7. Aynı öğeye yazılmış birebir aynı yorumlar tekilleştirildi.
-8. Kullanıcı adı kolonu kaldırıldı. Kaynakta zaten maskeliydi (`A** K**`) ve kişileri ayırt etmeye yaramıyordu.
+6. Türkçe olmayan yorumlar çıkarıldı. Türkçe karakter içermeyen ve İngilizce kelime oranı yüksek olan yorumlar İngilizce kabul edildi.
+7. Aynı mekana ya da ürüne yazılmış birebir aynı yorumlar tekilleştirildi.
+8. Kullanıcı adları kaldırıldı. Trendyol'da adlar zaten maskeliydi, Google verisinde ise yorumcu kimliği yoktu.
+9. Türkiye verisinde konumu Türkiye sınırları dışında kalan mekanlar çıkarıldı.
 
-| Adım | Mekan | Ürün |
-|---|---|---|
-| Ham satır | 838.583 | 582.601 |
-| Harfsiz / boş | -30.572 | -316 |
-| Çok kısa | -427 | -10 |
-| Türkçe değil | -68.108 | -71 |
-| Tekrar eden | -8.656 | -31.800 |
-| **Kalan** | **730.820** | **550.404** |
+| Adım | Türkiye mekan | İstanbul mekan | Ürün |
+|---|---|---|---|
+| Ham satır | 15.712.618 | 838.583 | 582.601 |
+| Metinsiz / harfsiz | -986.072 | -30.572 | -316 |
+| Çok kısa | -15.954 | -427 | -10 |
+| Türkçe değil | -861.970 | -68.108 | -71 |
+| Tekrar eden | -466.776 | -8.656 | -31.800 |
+| Türkiye dışı | -288.585 | - | - |
+| **Temiz** | **13.093.261** | **730.820** | **550.404** |
+| Depoda | 2.447.936 | 730.820 | 550.404 |
+
+### Konum bilgisi nasıl çıkarıldı?
+
+Google mekan kimliğinin (`0x14cac9007b628be1:...`) ilk kısmı, mekanın bulunduğu S2 hücresini gösterir. Bu hücre çözülerek yaklaşık enlem ve boylam elde edildi. Koordinatlar Türkiye il ve ilçe sınırlarıyla eşleştirildi. Sınırlar geoBoundaries üzerinden OpenStreetMap verisinden alındı. Mekanların yalnızca 26'sının ilçesi bulunamadı.
 
 ## Train / val / test ayrımı
 
-- Oranlar benzersiz metinler üzerinden %80 / %10 / %10, etikete göre tabakalı (stratified). Satır bazında bölümler yaklaşık 1.025.054 / 129.627 / 126.543.
-- Birebir aynı metin (ör. `çok güzel`) her zaman aynı bölüme düşer. Böylece eğitimde görülen bir cümle test kümesinde tekrar çıkmaz ve sonuçlar şişmez.
-- Ayrım iki alan (mekan + ürün) birlikte yapıldı. `load_sentiment()` ile tek tablo halinde alınabilir.
+- Oranlar %80 / %10 / %10.
+- Birebir aynı metin (ör. `çok güzel`) hangi kaynakta geçerse geçsin her zaman aynı bölüme düşer. Kontrol edildi: üç kaynakta birden fazla bölümde yer alan tek bir metin bile yok. Böylece eğitimde görülen bir cümle test kümesinde tekrar çıkmaz.
+- İstanbul ve ürün verisinde ayrım etikete göre tabakalı (stratified) yapıldı. Türkiye verisinde yeni metinler, metnin özet değerine (hash) göre bölüme atandı. Önceki verilerde geçen metinler ise oradaki bölümünü korudu.
 
 ## Öneri sistemi için notlar
 
-- Kaynaklardaki kullanıcı bilgisi anonim olduğu için kullanıcı-öğe etkileşim matrisi kurulamıyor. Bu yüzden klasik işbirlikçi filtreleme (collaborative filtering) yerine **içerik tabanlı ve duygu ağırlıklı** öneri yapılması öneriliyor.
-- Önerilen akış: model her yorum için duygu tahmini yapar, sonuçlar `place_id` / `product_id` bazında toplanır. Mekanlar ve ürünler kategori, ilçe, harcama aralığı gibi filtrelerle süzülüp duygu skoruna göre sıralanır.
-- `aspects` kolonu sayesinde "servisi iyi kafeler" ya da "kargosu hızlı elektronik ürünler" gibi konu bazlı sorgular yapılabilir. Mekanlarda bunun için ayrıca yıldızlı alt puanlar da var.
-- Az yorumu olan öğelerde ortalamalar güvenilir olmaz. Sıralamada `n_reviews` ile ağırlıklandırma (Bayesçi ortalama gibi) yapılmalı.
+- Kaynaklarda yorumcu kimliği olmadığı için kullanıcı-öğe matrisi kurulamıyor. Bu yüzden işbirlikçi filtreleme (collaborative filtering) yerine **içerik tabanlı ve duygu ağırlıklı** öneri yapılması öneriliyor.
+- Önerilen akış: model her yorum için duygu tahmini yapar, sonuçlar `place_id` / `product_id` bazında toplanır. Mekanlar il, ilçe, grup ve konuma göre filtrelenir, ardından duygu skoruna göre sıralanır.
+- `lat` / `lng` ile "yakınımdaki en iyi kafeler" gibi mesafeye dayalı öneriler yapılabilir.
+- `aspects` kolonu ile "servisi iyi" ya da "kargosu hızlı" gibi konu bazlı sorgular yapılabilir.
+- `reviewer_review_count` ve `local_guide`, deneyimli yorumcuların yorumlarına daha fazla ağırlık vermek için kullanılabilir.
+- Az yorumu olan mekanlarda ortalamalar güvenilir değil. Mekanların yaklaşık yarısında 8'den az yorum var. Sıralamada Bayesçi ortalama gibi bir düzeltme yapılmalı.
 
 ## Bilinen sınırlamalar
 
-- Etiketler puandan türetildi. "Yemek harikaydı ama garson çok kabaydı" diyip 4 yıldız veren biri `pozitif` sayılıyor. Puan ile metnin çeliştiği yorumlar az da olsa var.
-- `aspects` kolonu anahtar kelime eşleşmesiyle oluşturuldu, elle etiketlenmedi. Yön gösterici olarak kullanılmalı.
-- Mekanların büyük kısmı İstanbul'da. İlçe bilgisi sadece mekan adında ilçe ya da semt geçiyorsa dolu.
+- Etiketler puandan türetildi, elle etiketlenmedi. Metni ile puanı çelişen yorumlar az da olsa var.
+- `aspects` kolonu anahtar kelime eşleşmesiyle oluşturuldu. Yön gösterici olarak kullanılmalı.
+- Türkiye verisinin depodaki hali dengeli bir alt küme. Ham verideki etiket dağılımını yansıtmaz. Gerçek dağılım için tam veri (`full=True`) kullanılmalı.
+- İki Google Maps veri seti aynı derleyiciye ait. İstanbul mekanlarının bir kısmı Türkiye verisinde de var. Ortak metinler aynı bölüme düştüğü için sızıntı olmaz, `load_sentiment` tekrar eden metinleri atar.
+- Konum birkaç yüz metre sapabilir. İl sınırına yakın mekanlarda il ya da ilçe nadiren yanlış çıkabilir.
 - Ürün adları bağlantıdan üretildiği için Türkçe karakter içermiyor.
-- Yorum metinlerinde kişi adları (ör. doktor isimleri) geçebiliyor. Bunlar maskelenmedi.
+- Yorum metinlerinde kişi adları (ör. doktor ya da çalışan isimleri) geçebiliyor. Bunlar maskelenmedi.
 
 ## Kaynaklar ve lisans
 
-Veri seti aşağıdaki iki açık veri setinin temizlenip yeniden düzenlenmiş halidir. Sadece eğitim ve araştırma amaçlı kullanılmalıdır, ticari kullanım için uygun değildir.
+Veri seti aşağıdaki açık veri setlerinin temizlenip yeniden düzenlenmiş halidir. Sadece eğitim ve araştırma amaçlı kullanılmalıdır, ticari kullanım için uygun değildir.
 
-- **Turkish Google Maps Reviews (838k)**: Koçak, A. (2025). Hugging Face. https://doi.org/10.57967/hf/12322. Kullanım ve atıf koşulları: [LICENSE.md](https://huggingface.co/datasets/opdullah/turkish-google-maps-reviews/blob/main/LICENSE.md). Bu depodaki değişiklikler yukarıdaki temizleme adımlarında listelendi. Kullanılan sürüm 24 Temmuz 2025'te toplanan veridir.
+- **Turkish Google Maps Reviews (15M)**: Koçak, A. (2026). Hugging Face. https://doi.org/10.57967/hf/12321. Mart 2026'da toplanan sürüm kullanıldı.
+- **Turkish Google Maps Reviews (838k)**: Koçak, A. (2025). Hugging Face. https://doi.org/10.57967/hf/12322. 24 Temmuz 2025'te toplanan sürüm kullanıldı.
+- Her iki Google Maps veri setinin kullanım ve atıf koşulları kendi `LICENSE.md` dosyalarında yer alıyor. Bu depodaki değişiklikler yukarıdaki temizleme adımlarında listelendi.
 - **Trendyol Turkish Product Reviews**: https://huggingface.co/datasets/Doukan/trendyol-turkish-product-reviews, CC BY-NC 4.0.
+- **İl ve ilçe sınırları**: geoBoundaries (TUR ADM1 / ADM2). Kaynağı © OpenStreetMap katkıcıları, ODbL 1.0.
 
 Yorumların asıl hakları Google Maps ve Trendyol kullanıcılarına ve platformlara aittir. Veriyi kullanırken KVKK'ya uyulmalı, yorum sahiplerini tespit etmeye yönelik bir işlem yapılmamalıdır.
 
 ```bibtex
+@dataset{turkish_google_maps_reviews,
+  author    = {Koçak, Abdullah},
+  title     = {Turkish Google Maps Reviews},
+  year      = {2026},
+  publisher = {Hugging Face},
+  doi       = {10.57967/hf/12321},
+  url       = {https://huggingface.co/datasets/opdullah/turkish-google-maps-15M}
+}
+
 @dataset{turkish_gmaps_reviews_2025,
   author    = {Koçak, Abdullah},
   title     = {Turkish Google Maps Reviews (838k)},
