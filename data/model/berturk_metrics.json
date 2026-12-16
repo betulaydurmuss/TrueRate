@@ -1,0 +1,67 @@
+{
+  "model": "dbmdz/bert-base-turkish-cased",
+  "args": {
+    "data": "/kaggle/input/datasets/c411ister/truerate-sentiment",
+    "out": "/kaggle/working/berturk-sentiment",
+    "model": "dbmdz/bert-base-turkish-cased",
+    "max_len": 128,
+    "epochs": 2,
+    "batch": 32,
+    "lr": 3e-05,
+    "limit": 0
+  },
+  "train_rows": 300000,
+  "train_seconds": 3213,
+  "val": {
+    "macro_f1": 0.7382,
+    "accuracy": 0.8796,
+    "per_class_f1": {
+      "negatif": 0.8527,
+      "notr": 0.4183,
+      "pozitif": 0.9436
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negatif",
+        "notr",
+        "pozitif"
+      ],
+      "rows_true_cols_pred": [
+        [5508, 1101, 145],
+        [354, 1571, 326],
+        [303, 2588, 28104]
+      ]
+    },
+    "per_domain_macro_f1": {
+      "mekan": 0.7253,
+      "mekan_tr": 0.7451,
+      "urun": 0.6648
+    }
+  },
+  "test": {
+    "macro_f1": 0.739,
+    "accuracy": 0.8682,
+    "per_class_f1": {
+      "negatif": 0.85,
+      "notr": 0.4293,
+      "pozitif": 0.9376
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negatif",
+        "notr",
+        "pozitif"
+      ],
+      "rows_true_cols_pred": [
+        [51709, 10728, 1519],
+        [3439, 14643, 2699],
+        [2565, 22064, 216895]
+      ]
+    },
+    "per_domain_macro_f1": {
+      "mekan": 0.7211,
+      "mekan_tr": 0.7443,
+      "urun": 0.6516
+    }
+  }
+}

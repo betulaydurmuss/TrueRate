@@ -1,0 +1,10 @@
+{
+  "reviews": 3729160,
+  "clauses": 1935019,
+  "unique_texts": 5128130,
+  "clauses_by_domain": {
+    "mekan_tr": 1175741,
+    "mekan": 662651,
+    "urun": 96627
+  }
+}

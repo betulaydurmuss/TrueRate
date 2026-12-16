@@ -1,0 +1,47 @@
+{
+  "clause_weight": 0.5,
+  "val_tuning": {
+    "0.0": 0.6855,
+    "0.25": 0.6923,
+    "0.5": 0.7123,
+    "0.75": 0.6973,
+    "1.0": 0.6816
+  },
+  "test_all": {
+    "n": 27994,
+    "star_label_macro_f1": 0.7337,
+    "whole_review_macro_f1": 0.6935,
+    "clause_macro_f1": 0.6743,
+    "blend_macro_f1": 0.7119
+  },
+  "test_mixed_reviews": {
+    "n": 2244,
+    "star_label_macro_f1": 0.0,
+    "whole_review_macro_f1": 0.264,
+    "clause_macro_f1": 0.474,
+    "blend_macro_f1": 0.4084
+  },
+  "test_per_aspect": {
+    "lezzet": {
+      "n": 12089,
+      "star_label_macro_f1": 0.7836,
+      "whole_review_macro_f1": 0.7107,
+      "clause_macro_f1": 0.6666,
+      "blend_macro_f1": 0.7194
+    },
+    "ortam": {
+      "n": 5082,
+      "star_label_macro_f1": 0.5864,
+      "whole_review_macro_f1": 0.5703,
+      "clause_macro_f1": 0.5595,
+      "blend_macro_f1": 0.6012
+    },
+    "servis": {
+      "n": 10823,
+      "star_label_macro_f1": 0.7232,
+      "whole_review_macro_f1": 0.7116,
+      "clause_macro_f1": 0.7077,
+      "blend_macro_f1": 0.7341
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "rows_in": 3729160,
+  "read_more_removed": 26994,
+  "conflicting_texts": 12969,
+  "unique_texts": 3272727,
+  "train": {
+    "rows": 300000,
+    "by_domain_label": {
+      "mekan": {
+        "negatif": 17259,
+        "notr": 17160,
+        "pozitif": 17619
+      },
+      "mekan_tr": {
+        "negatif": 75643,
+        "notr": 73376,
+        "pozitif": 52381
+      },
+      "urun": {
+        "negatif": 7098,
+        "notr": 9464,
+        "pozitif": 30000
+      }
+    }
+  },
+  "val": {
+    "rows": 40000,
+    "by_domain_label": {
+      "mekan": {
+        "negatif": 1804,
+        "notr": 557,
+        "pozitif": 7639
+      },
+      "mekan_tr": {
+        "negatif": 4778,
+        "notr": 1462,
+        "pozitif": 13760
+      },
+      "urun": {
+        "negatif": 172,
+        "notr": 232,
+        "pozitif": 9596
+      }
+    }
+  },
+  "test": {
+    "rows": 326261,
+    "by_domain_label": {
+      "mekan": {
+        "negatif": 11706,
+        "notr": 3791,
+        "pozitif": 49783
+      },
+      "mekan_tr": {
+        "negatif": 51370,
+        "notr": 15838,
+        "pozitif": 146193
+      },
+      "urun": {
+        "negatif": 880,
+        "notr": 1152,
+        "pozitif": 45548
+      }
+    }
+  }
+}

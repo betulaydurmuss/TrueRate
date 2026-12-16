@@ -8,3 +8,13 @@ __pycache__/
 .idea/
 data/interim/
 data/full/
+
+# analiz modeli: büyük / ara dosyalar yerelde kalır, depoya eklenmez
+data/model/**/*.parquet
+data/model/**/*.safetensors
+data/model/*.joblib
+data/model/teslim/
+data/model/kaggle/
+data/model/kaggle_predict/
+data/model/ornek_cikti.json
+data/model/kontrol_listesi.md

@@ -1,0 +1,90 @@
+{
+  "bias": [
+    -1.25,
+    -1.75,
+    0.0
+  ],
+  "labels": [
+    "negatif",
+    "notr",
+    "pozitif"
+  ],
+  "val_macro_f1_raw": 0.6892,
+  "val_macro_f1_tuned": 0.7243,
+  "test_raw": {
+    "macro_f1": 0.6927,
+    "accuracy": 0.8217,
+    "per_class_f1": {
+      "negatif": 0.8102,
+      "notr": 0.3613,
+      "pozitif": 0.9066
+    },
+    "per_domain_macro_f1": {
+      "mekan": 0.6709,
+      "mekan_tr": 0.701,
+      "urun": 0.5743
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negatif",
+        "notr",
+        "pozitif"
+      ],
+      "rows_true_cols_pred": [
+        [
+          50270,
+          12246,
+          1440
+        ],
+        [
+          4027,
+          14394,
+          2360
+        ],
+        [
+          5838,
+          32263,
+          203423
+        ]
+      ]
+    }
+  },
+  "test_tuned": {
+    "macro_f1": 0.7278,
+    "accuracy": 0.887,
+    "per_class_f1": {
+      "negatif": 0.8323,
+      "notr": 0.4034,
+      "pozitif": 0.9477
+    },
+    "per_domain_macro_f1": {
+      "mekan": 0.7193,
+      "mekan_tr": 0.7318,
+      "urun": 0.612
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negatif",
+        "notr",
+        "pozitif"
+      ],
+      "rows_true_cols_pred": [
+        [
+          51787,
+          6826,
+          5343
+        ],
+        [
+          4818,
+          9341,
+          6622
+        ],
+        [
+          3882,
+          9369,
+          228273
+        ]
+      ]
+    }
+  }
+}

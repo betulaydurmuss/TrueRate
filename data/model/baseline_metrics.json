@@ -1,0 +1,81 @@
+{
+  "model": "tfidf(word 1-2 + char_wb 3-5) + logistic regression",
+  "train_rows": 300000,
+  "fit_seconds": 640,
+  "val": {
+    "macro_f1": 0.6892,
+    "accuracy": 0.8335,
+    "per_class_f1": {
+      "negatif": 0.8077,
+      "notr": 0.3454,
+      "pozitif": 0.9145
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negatif",
+        "notr",
+        "pozitif"
+      ],
+      "rows_true_cols_pred": [
+        [
+          5316,
+          1290,
+          148
+        ],
+        [
+          422,
+          1541,
+          288
+        ],
+        [
+          671,
+          3842,
+          26482
+        ]
+      ]
+    },
+    "per_domain_macro_f1": {
+      "mekan": 0.6752,
+      "mekan_tr": 0.701,
+      "urun": 0.581
+    }
+  },
+  "test": {
+    "macro_f1": 0.6927,
+    "accuracy": 0.8217,
+    "per_class_f1": {
+      "negatif": 0.8102,
+      "notr": 0.3613,
+      "pozitif": 0.9066
+    },
+    "confusion_matrix": {
+      "labels": [
+        "negatif",
+        "notr",
+        "pozitif"
+      ],
+      "rows_true_cols_pred": [
+        [
+          50270,
+          12246,
+          1440
+        ],
+        [
+          4027,
+          14394,
+          2360
+        ],
+        [
+          5838,
+          32263,
+          203423
+        ]
+      ]
+    },
+    "per_domain_macro_f1": {
+      "mekan": 0.6709,
+      "mekan_tr": 0.701,
+      "urun": 0.5743
+    }
+  }
+}
